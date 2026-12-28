@@ -922,7 +922,7 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "People make smaller servers out of one server and share its memory, processor and disk among them, never more than it was given.",
-   "file": "https://github.com/byteprinthq/splitter/releases/download/v1.0.2/splitter-1.0.2.byp",
+   "file": "https://github.com/byteprinthq/splitter/releases/download/v1.0.3/splitter-1.0.3.byp",
    "id": "splitter",
    "keywords": [
     "split",
@@ -932,13 +932,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Splitter",
-   "notes": "- Each tab has its own address: the browser's back button goes one tab back, and a reload stays where one was.\n- Every page of the panel starts faster: the addresses of Splitter are only read when somebody asks for them\n- Removed and installed again, Splitter gets all of its tables with their indexes: one step was left marked as done",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "99b8a22c833f2a683f5a1fd2f7d7ee487bd7b988bdb538a8f392ed01eca546b0",
-   "version": "1.0.2",
+   "sha256": "f418d3976496ed47038be122da970bdcc9303ee56a9167a4e2ffdcee40e44575",
+   "version": "1.0.3",
    "icon": "https://raw.githubusercontent.com/bloxent/splitter/main/art/icon.png",
    "source": "https://github.com/byteprinthq/splitter",
-   "time": 1798179104
+   "time": 1798500386
   },
   {
    "author": "Zrzur",
@@ -1049,17 +1049,17 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Deleted files wait in a trash and can be brought back.",
-   "file": "https://github.com/byteprinthq/trash/releases/download/v1.1.1/trash-1.1.1.byp",
+   "file": "https://github.com/byteprinthq/trash/releases/download/v1.1.2/trash-1.1.2.byp",
    "id": "trash",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Trash",
-   "notes": "- Tidying up costs the panel little: the scheduler only puts one job into the queue, at minutes of its own, and only while a trash holds something. The job works in short turns and leaves a node that does not answer alone for half an hour, so a slow node holds up neither the scheduler nor the queue\n- A list that was lost is made again only for things that lay at most 100 folders deep. Deeper ones are still kept and brought back as before, as long as the list is there\n- With every trash empty the folders are no longer compared with the list once an hour; it starts again with the first thing that is deleted",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "1d1005a60c66fac5f03668a743eca8e5f46b420dcacc5e443065f831adeb9352",
-   "version": "1.1.1",
+   "sha256": "553df8368a0c8af717bf35f5b8294f7e664ecf7d5159cc1558cea844adef1183",
+   "version": "1.1.2",
    "icon": "https://raw.githubusercontent.com/bloxent/trash/main/art/icon.png",
    "source": "https://github.com/byteprinthq/trash",
-   "time": 1798256466
+   "time": 1798500599
   },
   {
    "author": "Zrzur",
