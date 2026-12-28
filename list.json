@@ -77,17 +77,17 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Encrypted backups that only save what changed, with single files to bring back, a plan and regular checks.",
-   "file": "https://github.com/byteprinthq/backups-plus/releases/download/v1.0.3/backups-plus-1.0.3.byp",
+   "file": "https://github.com/byteprinthq/backups-plus/releases/download/v1.1.0/backups-plus-1.1.0.byp",
    "id": "backups-plus",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Backups",
-   "notes": "- The planner of the panel no longer waits for a node: looking through the storages, tidying files and telling a game to go on are one job of the queue\n- The administrator's page names the node that lacks the program of Node, instead of speaking of \"this server's node\" where there is no server\n- The dialogs no longer make the whole panel slow to update",
+   "notes": "- Two new kinds of storage: **Google Drive** and **OneDrive**, personal or of an organisation. You sign in with a client of your own; the dialog shows the address to type in there and the steps\n- With Google and with a personal OneDrive the sign-in sees only what these backups put there. Tokens lie encrypted in the panel, are renewed by themselves and never reach the browser\n- A sign-in that was withdrawn, a full drive, too many questions and a folder that is gone each have a sentence of their own. Nothing is asked again and again after the sign-in is over\n- Not tried with real accounts yet, only with stand-ins for Google and Microsoft made after their documentation. The README says what that means for you\n- For these two the program on the node has to be 1.5.0 (page Node, with Backups ticked). An older one says so, and every other storage goes on as before",
    "panel": "^2.0",
-   "sha256": "108fc9f49fcf8932a57f279ab0151cd87d3775345dd2fea2b4753cac2a9cbb8b",
-   "version": "1.0.3",
+   "sha256": "092da39d87ecc5d4e7f47e3746e7404073e38e48d3a797c2bf18bd39bf47e02b",
+   "version": "1.1.0",
    "icon": "https://raw.githubusercontent.com/byteprinthq/backups-plus/main/art/icon.png",
    "source": "https://github.com/byteprinthq/backups-plus",
-   "time": 1798317067
+   "time": 1798421396
   },
   {
    "author": "Zrzur",
