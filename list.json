@@ -660,17 +660,17 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Minecraft player manager: who is on, kick, ban, teleport, inventory viewer, health and statistics. 19 more games.",
-   "file": "https://github.com/byteprinthq/players/releases/download/v1.3.0/players-1.3.0.byp",
+   "file": "https://github.com/byteprinthq/players/releases/download/v1.4.0/players-1.4.0.byp",
    "id": "players",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Players",
-   "notes": "- Effects: see which ones somebody has, give any effect with strength and time, take one away or all\n- Advancements: see what somebody reached, give and take one or all. For somebody who is not on, their file is changed\n- Move things in the inventory: drag with the mouse, or press and choose \"Move\". Two things swap places\n- Banned addresses in a list of their own, also with an end, with a right of its own\n- Begin anew: wipe the inventory, statistics or advancements of one person while they are not on. A copy is kept and can be brought back. With a right of its own\n- The map around somebody and where they last died, with the extension Worlds 1.1\n- The skin as a figure to turn\n- Who came how often: visits, days and time of each person\n- How many are on, above the console and in the list of servers. The owner can switch it off\n- With Insights 1.1: the numbers of players over time, and a link to the busiest hours of the week\n- On a phone, the places of the inventory no longer overlap\n- When the server for names is out of order, faces and skins are simply missing; the panel no longer writes it down as a fault\n- A new world of an old Minecraft version is recognised at once\n\nSubusers get neither of the two new rights by themselves: give them under Users.",
+   "notes": "- Things look as in the game: the same pictures, blocks at the same angle, numbers, wear and the shimmer of enchantments, also for potions, banners, shields, heads, dyed and trimmed armour\n- Hearts, food, armour points, experience, effects and the frames of advancements are the game's own too\n- Choose a thing to give by its picture, out of all things of the server's version\n- The pictures come from Mojang, once for each version, and only for servers that have accepted its EULA. New setting for the owner: \"Pictures of the game\". Off, or without Mojang: the drawn signs as before\n- What is known about a thing stands beside the inventory and no longer covers its neighbours\n- The box of a thing says its number once\n- No ring around a whole box that has just opened\n- Room at the end of the page, so that a button in the corner of the window covers nothing",
    "panel": "^2.0",
-   "sha256": "10536b0a39046afd6fa6803c27c14ea9110a16044f97836b98282238c53f2f89",
-   "version": "1.3.0",
+   "sha256": "5ad0be3c82c81f6020b73ea5c64e94a93f089b02fb13fb6469330cab433013b1",
+   "version": "1.4.0",
    "icon": "https://raw.githubusercontent.com/byteprinthq/players/main/art/icon.png",
    "source": "https://github.com/byteprinthq/players",
-   "time": 1798453764
+   "time": 1798466286
   },
   {
    "author": "Zrzur",
