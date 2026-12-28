@@ -393,7 +393,7 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Move a server here from another host: from another panel, SFTP, FTP, an archive or git, with a check at the end.",
-   "file": "https://github.com/byteprinthq/importer/releases/download/v1.0.3/importer-1.0.3.byp",
+   "file": "https://github.com/byteprinthq/importer/releases/download/v1.0.4/importer-1.0.4.byp",
    "id": "importer",
    "keywords": [
     "import",
@@ -404,13 +404,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Importer",
-   "notes": "- The folder .factorio belongs to the extension Factorio and is left alone\n- The folder .files-uploads, where Files keeps uploads that are not finished, is left alone too\n- With no import going on and nothing to tidy away, Importer no longer does anything every minute and hour in the background\n- The look after running imports happens in the queue: a node that does not answer no longer holds up the schedules of the panel\n- The words of its pages come with them instead of from the panel, so a page no longer waits for the panel a second time\n- The dialogs no longer make the whole panel slow to update",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours\n- The folders of Counter-Strike 2, Don't Starve Together, Garry's Mod, 7 Days to Die and Valheim are left alone, like those of our other extensions",
    "panel": "^2.0",
-   "sha256": "3db728e37fc4ab1b9936f1e0dab1027474445aa4cf22e78d688e425314aa954c",
-   "version": "1.0.3",
+   "sha256": "154e2e732d1e5092e626dbda96674018a59fcd6f14c5ace94dfc15269c81309d",
+   "version": "1.0.4",
    "icon": "https://raw.githubusercontent.com/bloxent/importer/main/art/icon.png",
    "source": "https://github.com/byteprinthq/importer",
-   "time": 1798311110
+   "time": 1798497526
   },
   {
    "author": "Zrzur",
@@ -480,7 +480,7 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Find out why a server does not run: every log in one place, known problems in plain words, and links for helpers without private things.",
-   "file": "https://github.com/byteprinthq/logs/releases/download/v1.1.0/logs-1.1.0.byp",
+   "file": "https://github.com/byteprinthq/logs/releases/download/v1.1.1/logs-1.1.1.byp",
    "id": "logs",
    "keywords": [
     "logs",
@@ -491,13 +491,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Logs",
-   "notes": "- Repair by a press where it is certain: it shows exactly what changes, keeps a copy, and can be taken back for 30 days\n- How the server is, in one sentence with what was seen, since when, and what is not known\n- The reason stands above the console as soon as the problem is written there. Other pages of a server ask nothing any more, also when it is off\n- Check any other log: pasted, or a file from your computer or the server. Nothing of it is kept\n- What a player writes in the chat, as a command or as a name is no longer taken for a problem, a start or the end of a server\n- Shared logs: IP addresses are also covered when they are written as 1[.]2[.]3[.]4, in links or behind the word version; passwords also in sentences, lists and commands of players\n- A repair waits while a backup is being made or another extension changes something on the server\n- Messages of Wings are recognised under any name of the panel, not only Pterodactyl\n- What you share opens at its first line. In Arabic, the close button of a dialog no longer lies on its title, and folded steps of a trace read from the right\n- The console and every other page react faster: the styles of the dialogs no longer make the browser look through the whole page\n- 63 more rules, 138 in all: Java, Node.js, Python, .NET, Fabric, proxies, Rust, ARK, Project Zomboid, Palworld, Satisfactory, Factorio, Terraria, FiveM\n- What the last run says comes before what an older log says\n- An address the machine does not have is no longer also called a port in use\n- Cleaning runs inside the panel's planner in small pieces, no longer in two PHP processes of its own, and only when something waits. What lies at mclo.gs is deleted there by the panel's queue",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "ede1ccab62095ab3ad057b8508610ed7f7f66968957769c2f54f5ec25fb4bd40",
-   "version": "1.1.0",
+   "sha256": "2b0a218e92d973ba59a24dfb21e2ed990da9311d82f0255d286c3571df39d092",
+   "version": "1.1.1",
    "icon": "https://raw.githubusercontent.com/bloxent/logs/main/art/icon.png",
    "source": "https://github.com/byteprinthq/logs",
-   "time": 1798268943
+   "time": 1798497624
   },
   {
    "author": "Zrzur",
@@ -526,7 +526,7 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Find, install, update and remove plugins, mods, modpacks, data packs and resource packs, let Bedrock players in, and look after the add-ons of a Bedrock server.",
-   "file": "https://github.com/byteprinthq/market/releases/download/v1.3.0/market-1.3.0.byp",
+   "file": "https://github.com/byteprinthq/market/releases/download/v1.3.1/market-1.3.1.byp",
    "id": "market",
    "keywords": [
     "minecraft",
@@ -540,13 +540,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Market",
-   "notes": "- Something new can take itself back when the server does not start with it. The page says what the console said. It stays as it is when a person has done something meanwhile\n- Mods that only players need are named before the install and left out, alone and inside packs. Tick one to install it all the same. Next to the marks on Modrinth this uses the public list Bad Mod Tags, which can be switched off\n- Several resource packs become one: collect them, put them in order, and the panel hands the result to the players with its SHA-1\n- A mod for other software can bring it along, as one change with one way back. Needs Versions\n- Collect several projects and install them in one go. Mark several installed ones to switch, install again or remove them\n- Filter mods by game version and loader also where the server runs other software, and show those only players need when you ask\n- A running change can be stopped as long as nothing on the server was swapped\n- A modpack can begin clean: the mods and settings of before are put aside first\n- Versions can ask Market which plugins and mods fit a new version, and have them brought along\n- The page and its dialogs read from right to left in Arabic also without a theme that turns the panel\n- A change that has just ended is no longer shown twice under Changes\n- Packs could no longer be read when the panel's scheduler, which often runs as root, had made the folder for them first. Folders left behind that way are repaired by themselves\n- Boxes to tick can be seen well on dark looks\n- At the bottom of the page stands whose work this is",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "548f464faaf66926ba8d2fd61637911c116f211a55a180970498cce9f7a9c3a8",
-   "version": "1.3.0",
+   "sha256": "ca0dc19d5a3f6b27ac2aeb6509321f3672c6a0f4bd16e61d948c4dd40fda132e",
+   "version": "1.3.1",
    "icon": "https://raw.githubusercontent.com/bloxent/market/main/art/icon.png",
    "source": "https://github.com/byteprinthq/market",
-   "time": 1798468824
+   "time": 1798497719
   },
   {
    "author": "Zrzur",
@@ -693,7 +693,7 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Decide for each extension which games get it and how much of it. If you remove it, every extension works as it did before.",
-   "file": "https://github.com/byteprinthq/plans/releases/download/v2.0.2/plans-2.0.2.byp",
+   "file": "https://github.com/byteprinthq/plans/releases/download/v2.0.3/plans-2.0.3.byp",
    "id": "plans",
    "keywords": [
     "plans",
@@ -703,13 +703,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Plans",
-   "notes": "- Factorio stands on the first tab of the page of a game, like the other tools of a game\n- The words of its pages come with them instead of from the panel, so a page no longer waits for the panel a second time",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "0c5090972aaa0be6815af6801ee3656a4b80ab493961608604a103af7d9f4ad0",
-   "version": "2.0.2",
+   "sha256": "fba993f80fab3d6901ca0833e56e9fcdf4b6d14249319895e18e4e95dc309de4",
+   "version": "2.0.3",
    "icon": "https://raw.githubusercontent.com/bloxent/plans/main/art/icon.png",
    "source": "https://github.com/byteprinthq/plans",
-   "time": 1798255911
+   "time": 1798497829
   },
   {
    "author": "Zrzur",
@@ -754,17 +754,17 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Every server is a world of its own. A game look for the whole panel, with every colour in your hands.",
-   "file": "https://github.com/byteprinthq/roost/releases/download/v2.4.5/roost-2.4.5.byp",
+   "file": "https://github.com/byteprinthq/roost/releases/download/v2.5.0/roost-2.5.0.byp",
    "id": "roost",
    "name": "Roost",
-   "notes": "- A page of a server that lies open behind another window for hours no longer keeps the processor busy or fills the memory: charts, meters and landscapes wait until they can be seen, then show the newest numbers at once",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- Your own order: press Order above your servers and pull them where you want them, also inside folders, with the arrow keys, and with a finger on a phone. Only you see it, on every device. A new server stands at the end; \"As it was\" brings back the order of the panel. The list of the API keeps the…\n- Places: give every location a flag and a name in Loupe, Servers. They stand on the cards, in the lists and on the page of a server. Nothing shows until you set one. Countries whose flag bears a cross are drawn as their two letters on their colours\n- Servers say who needs somebody: crashed, disk nearly full, last backup failed, ends soon. And how many people are on. Crashes and people come from Insights and Players, the end from Shop, if you have them, in one question for the whole list\n- Your own menu: put the pages of a server in your order and the ones you rarely need under Other, with the small button above the menu or a right press on a page. Nothing is hidden, and one press brings all back\n- A bar to change between servers, with their state, the pinned ones first. It opens the page you left. Off until you switch it on in Loupe, Tools\n- Blur addresses for a stream: the eye below the menu or the key X. Addresses, names with a port and e-mail are blurred on every page, those of other extensions and the console too. An owner can switch it on for the whole admin area\n- Every page of a server opens as a floating window, those of extensions too. At the edge of the screen a window takes half of it, and windows you put away wait in a dock\n- From one server straight to another no longer ends on \"CancelledError\" now and then\n- When the menu becomes narrow, the names of its pages no longer fade over the page\n- A name in Arabic letters stands on the same side as the names around it\n- In Arabic every dialog starts on the right, its title too, and the X stands on the left\n- The address of a server is no longer cut off on its page: a long one is a little smaller and goes on in a second line\n- The line \"Bloxent by Zrzur\" has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on with its own look, and nothing is deleted or sent. A fingerprint shows that Roost is ours",
    "panel": "^2.0",
-   "sha256": "50f32495bacc8e2fdb4eee93329c383c6d15e2203c87383a2d724c6be0106ec0",
+   "sha256": "6b2a546d2a69790dfbac764f0bdedc9e30a2b148b6ae248e72d29fe11d1f240c",
    "type": "theme",
-   "version": "2.4.5",
+   "version": "2.5.0",
    "icon": "https://raw.githubusercontent.com/bloxent/roost/main/art/icon.png",
    "source": "https://github.com/byteprinthq/roost",
-   "time": 1798314936
+   "time": 1798497944
   },
   {
    "author": "Zrzur",
@@ -967,7 +967,7 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Players join at survival.example.com instead of an address with a port. People choose the name, the DNS records look after themselves.",
-   "file": "https://github.com/byteprinthq/subdomains/releases/download/v1.0.2/subdomains-1.0.2.byp",
+   "file": "https://github.com/byteprinthq/subdomains/releases/download/v1.0.3/subdomains-1.0.3.byp",
    "id": "subdomains",
    "keywords": [
     "dns",
@@ -977,19 +977,19 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Subdomains",
-   "notes": "- The settings of a domain have a way back at their top, and the browser's back button leads to the domains instead of leaving the page.\n- The question about unsaved changes is asked in your language.\n- Every page of the panel starts faster: the addresses of Subdomains are only read when somebody asks for them",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours\n- The short record that a test of a key makes and takes away again begins with `bloxent-test`",
    "panel": "^2.0",
-   "sha256": "361ead74f8dda69129b2859623bf819a8e3bae694705a2e51739fef5229f80f6",
-   "version": "1.0.2",
+   "sha256": "b33894aa9b32409197f8e552073ddca6da96b9270edd0d05e6bc2ce2314b1c7c",
+   "version": "1.0.3",
    "icon": "https://raw.githubusercontent.com/bloxent/subdomains/main/art/icon.png",
    "source": "https://github.com/byteprinthq/subdomains",
-   "time": 1798179095
+   "time": 1798498020
   },
   {
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "People ask for help inside the panel, and your team answers there, without a second program.",
-   "file": "https://github.com/byteprinthq/support/releases/download/v1.1.3/support-1.1.3.byp",
+   "file": "https://github.com/byteprinthq/support/releases/download/v1.1.4/support-1.1.4.byp",
    "id": "support",
    "keywords": [
     "support",
@@ -999,13 +999,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Support",
-   "notes": "- In 1.1.2 the dialogs of the team and of the admin pages had lost their look: the tile was back behind the close sign, their buttons and labels could stand in capitals, and in Arabic they ran from the left. They look as before again",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "6b6c2ca2cbe69876e532061d385e052abc817e6981d2f8ddd66618c7ecd2aeeb",
-   "version": "1.1.3",
+   "sha256": "83f85e8d72470a229fbd42b53adc83d196a2b2c6758585dcc17ae6673c913db7",
+   "version": "1.1.4",
    "icon": "https://raw.githubusercontent.com/bloxent/support/main/art/icon.png",
    "source": "https://github.com/byteprinthq/support",
-   "time": 1798281364
+   "time": 1798498145
   },
   {
    "author": "Zrzur",
