@@ -907,17 +907,17 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Everything a Terraria server needs in one place: settings as forms, players and bans, worlds with a way back, mods and plugins, versions and events. For vanilla, TShock and tModLoader.",
-   "file": "https://github.com/byteprinthq/terraria/releases/download/v1.0.2/terraria-1.0.2.byp",
+   "file": "https://github.com/byteprinthq/terraria/releases/download/v1.1.0/terraria-1.1.0.byp",
    "id": "terraria",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Terraria",
-   "notes": "- The panel reacts quicker: the look of the dialogs no longer makes the browser go over the whole page again after every small change on it\n- Quieter in the background: nothing runs on the schedule of the panel while nothing is planned or waiting\n- A queue that is behind no longer fills up with the same question, and a node that does not answer is left alone for two minutes",
+   "notes": "- With our extension Insights the first page shows how many played over the last 24 hours, seven and 30 days, beside processor, memory and network. Without it nothing changes\n- For that the game can be asked every five minutes how many play. Off until you switch it on under More, because each question leaves lines in the console",
    "panel": "^2.0",
-   "sha256": "c7ccb3caa55d9ff5bbb61bb241226278a1fb87b648acab99fe38ba341f7d322a",
-   "version": "1.0.2",
+   "sha256": "9799533b5512ac0e233a52a702a7aa4e39375087618c6516342ee712647bfc0a",
+   "version": "1.1.0",
    "icon": "https://raw.githubusercontent.com/byteprinthq/terraria/main/art/icon.png",
    "source": "https://github.com/byteprinthq/terraria",
-   "time": 1798305558
+   "time": 1798422081
   },
   {
    "author": "Zrzur",
