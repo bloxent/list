@@ -232,6 +232,22 @@
   {
    "author": "Zrzur",
    "date": "2026-12-28",
+   "description": "Everything a Don't Starve Together server needs in one place: the surface and the caves, every setting as a form, the Klei token, how the world is, players and bans, Workshop mods, copies of the world, going back in time, and planned restarts.",
+   "file": "https://github.com/byteprinthq/dontstarve/releases/download/v1.0.0/dontstarve-1.0.0.byp",
+   "id": "dontstarve",
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Don't Starve Together",
+   "notes": "The first version.\n\n- A page \"Don't Starve Together\" on every server that runs the game: running or not, who is on, day, season and time of day, the surface and the caves\n  with their connection, and in sentences what deserves a look.\n- Recognises servers that run both worlds in one container and servers that run only one, and says what is not possible in which case.\n- `cluster.ini` and every `server.ini` as a form in plain words. You see each change before it is written, earlier states can come back, and comments and\n  settings this page does not know stay as they are.\n- The server token from Klei can be set. It is never shown again and stands in no log.\n- World options (`worldgenoverride.lua`, `leveldataoverride.lua`) as a form. The files are read, never run; what is worked out in them stays untouched.\n- Players: message, kick, ban with or without an end, administrators, reserved places.\n- Mods from the Steam Workshop with their names, in the lists of all worlds alike: add, switch, set, remove, and who needs them.\n- Copies of the world, download, bring a world, going back in time, new worlds, each with a copy first.\n- Restarts with warnings and at fixed times, with a copy if you like.\n- Seven languages: English, Arabic, German, French, Spanish, Russian, Chinese.",
+   "panel": "^2.0",
+   "sha256": "32102df67096fc3d043ee36990eff8505c6dd863b391372d735303af070178aa",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/dontstarve/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/dontstarve",
+   "time": 1798470294
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-28",
    "description": "Use the same server for another game, and come back to the one before.",
    "file": "https://github.com/byteprinthq/eggs/releases/download/v1.1.2/eggs-1.1.2.byp",
    "id": "eggs",
