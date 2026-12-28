@@ -314,6 +314,22 @@
   {
    "author": "Zrzur",
    "date": "2026-12-28",
+   "description": "Everything a Garry's Mod server needs in one place: Lua errors by addon, settings as a form, Workshop and folder addons, what players download, game modes, maps, players and bans, ULX admins, copies of the data and planned restarts.",
+   "file": "https://github.com/byteprinthq/garrysmod/releases/download/v1.0.0/garrysmod-1.0.0.byp",
+   "id": "garrysmod",
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Garry's Mod",
+   "notes": "- First version: overview, players, maps, settings, addons, admins, data and restarts of a Garry's Mod server, on one page.\n- Lua errors from the console, grouped by the addon that throws them, in plain words.\n- Workshop collection and single Workshop addons with names and sizes, and the list of what players download, the cure for purple squares and ERROR models.\n- Addons and game modes from GitHub or from an uploaded archive, checked before they are unpacked. DarkRP, ULib and ULX with one press.\n- Bans with an end, groups and rights of ULX and ULib, and the two groups the game itself knows.\n- Copies of garrysmod/data and sv.db, and planned restarts with warnings in the game.\n- Every change to a file can be taken back.\n- In English, Arabic, German, French, Spanish, Russian and Chinese.",
+   "panel": "^2.0",
+   "sha256": "29b9b91d0700405ef78f46cde7da575351e6a23053aa99e70eded67eb79d895d",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/garrysmod/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/garrysmod",
+   "time": 1798457816
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-28",
    "description": "Ask why your server does not start and get an answer that fits it. Repairs are shown first and happen only when you press.",
    "file": "https://github.com/byteprinthq/helper/releases/download/v1.1.0/helper-1.1.0.byp",
    "id": "helper",
