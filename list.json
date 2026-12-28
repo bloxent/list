@@ -502,6 +502,29 @@
   {
    "author": "Zrzur",
    "date": "2026-12-28",
+   "description": "The panel's letters in your own words and look, written like a letter. Letters to all or some people, sent in small steps, and a list of what went out and what failed.",
+   "file": "https://github.com/byteprinthq/mail/releases/download/v1.0.0/mail-1.0.0.byp",
+   "id": "mail",
+   "keywords": [
+    "mail",
+    "email templates",
+    "newsletter",
+    "notifications",
+    "smtp"
+   ],
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Mail",
+   "notes": "- **Write it like a letter:** the letter is its own editor, with headings, text, pictures, buttons, lists of facts, lines and a footer. Beside it at once: computer, phone, a dark mail program and Arabic from the right, and the plain text that always goes along.\n- **A letter that knows:** the name of the person, the server, its address, node, end date and last backup, with words of your own for what is not known, and buttons that lead to exactly that server.\n- **The panel's letters in your words,** in seven languages, one by one. The panel's own text is one press away, and it goes out by itself when yours cannot be used.\n- **Four letters the panel does not have:** a failed backup, a suspended server, one that is open again, one that has moved.\n- **Letters to people:** chosen by what they have, counted, with names, now or at a time, in small steps with pause and stop, never twice, and without those who do not want them.\n- **Sent:** what went out, what failed and why in plain words, and send again.\n- **Look and check:** one look for all letters, also those of other extensions, and a look at the mail server, the sender and the DNS.",
+   "panel": "^2.0",
+   "sha256": "ead4342c4aaabdb9805743a857bd719d6fd7524e59ef7228f864fd7f75c39b6e",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/bloxent/mail/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/mail",
+   "time": 1798497339
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-28",
    "description": "Find, install, update and remove plugins, mods, modpacks, data packs and resource packs, let Bedrock players in, and look after the add-ons of a Bedrock server.",
    "file": "https://github.com/byteprinthq/market/releases/download/v1.3.0/market-1.3.0.byp",
    "id": "market",
