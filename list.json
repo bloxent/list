@@ -158,17 +158,17 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "A console you like to use: own buttons for commands, suggestions while you type, search, colours, and a small console on every page.",
-   "file": "https://github.com/byteprinthq/commands/releases/download/v1.1.1/commands-1.1.1.byp",
+   "file": "https://github.com/byteprinthq/commands/releases/download/v1.1.2/commands-1.1.2.byp",
    "id": "commands",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Console Tools",
-   "notes": "- Pages of the panel answer sooner on slower computers: the look of our dialogs no longer makes the browser work out the whole page again after every small change, also while no dialog is open",
+   "notes": "- The small console opens from the menu of the server. Its button no longer lies on top of the page, and on a phone it is only as large as its icon\n- The small console opens beside the menu, not on it\n- At the bottom of our own pages stands whose work this is",
    "panel": "^2.0",
-   "sha256": "c02e914a8e49d1ef75824b6efdf4398eb23e4be6b82189f48d861b2881b120f1",
-   "version": "1.1.1",
+   "sha256": "299d820ee395c13475ac92e14aadd38ff35b533a61169812891b6411622d42de",
+   "version": "1.1.2",
    "icon": "https://raw.githubusercontent.com/byteprinthq/commands/main/art/icon.png",
    "source": "https://github.com/byteprinthq/commands",
-   "time": 1798268595
+   "time": 1798465382
   },
   {
    "author": "Zrzur",
