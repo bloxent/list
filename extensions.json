@@ -818,17 +818,17 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Finds harmful files on game servers early, says how sure it is and what to do.",
-   "file": "https://github.com/bloxent/scanner/releases/download/v1.0.3/scanner-1.0.3.byp",
+   "file": "https://github.com/bloxent/scanner/releases/download/v1.0.4/scanner-1.0.4.blx",
    "id": "scanner",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Scanner",
-   "notes": "- Quieter in the background: while no node has the program yet, Scanner runs nothing at all on the schedule of the panel\n- Everything that asks a node or an address outside runs in the queue of the panel, no longer inside its schedule: what is slow holds up no schedule of a server\n- A node that does not answer is left alone for five minutes, and what waits for it is kept\n- A look or a mail that fails no longer keeps the others of the same minute waiting",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours\n- The test archive counts only when every word in it was recognised, also with versions 1.4 and 1.5 of the program on the node",
    "panel": "^2.0",
-   "sha256": "6d130bbd5cf2f48790d12978d8a0d87ca44829e3f713ad708f8efee7fa89e662",
-   "version": "1.0.3",
+   "sha256": "ca555e2358882ad1e8cd87d1d2764ed0fdd7414bfebb1f176ed36b779b4b5e9f",
+   "version": "1.0.4",
    "icon": "https://raw.githubusercontent.com/bloxent/scanner/main/art/icon.png",
    "source": "https://github.com/bloxent/scanner",
-   "time": 1798263532
+   "time": 1798501073
   },
   {
    "author": "Zrzur",
