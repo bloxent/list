@@ -834,7 +834,7 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Dress your panel for Ramadan, both Eids, Christmas, New Year and 25 more celebrations, or for the season. The right days come by themselves, and everybody can switch it off.",
-   "file": "https://github.com/byteprinthq/seasons/releases/download/v1.0.1/seasons-1.0.1.byp",
+   "file": "https://github.com/byteprinthq/seasons/releases/download/v1.0.2/seasons-1.0.2.byp",
    "id": "seasons",
    "keywords": [
     "decoration",
@@ -845,13 +845,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Seasons",
-   "notes": "- Every page of the panel starts faster: the addresses of Seasons are only read when somebody asks for them",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "cb99a2bf55bf102fb033f69ad167b575b0f7699c302049deb691bbcba95294f1",
-   "version": "1.0.1",
+   "sha256": "aaa574cc5c30fafc2eb41b5c177f61cee71db7c0f37061aa4a5f9446cf9fed70",
+   "version": "1.0.2",
    "icon": "https://raw.githubusercontent.com/bloxent/seasons/main/art/icon.png",
    "source": "https://github.com/byteprinthq/seasons",
-   "time": 1798179133
+   "time": 1798499757
   },
   {
    "author": "Zrzur",
