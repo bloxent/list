@@ -785,6 +785,22 @@
   {
    "author": "Zrzur",
    "date": "2026-12-28",
+   "description": "Everything a 7 Days to Die server needs in one place: every setting as a form, players, bans and admins, saved games with a way back, new random worlds, mods, and restarts that stay clear of the blood moon.",
+   "file": "https://github.com/byteprinthq/sevendays/releases/download/v1.0.0/sevendays-1.0.0.byp",
+   "id": "sevendays",
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "7 Days to Die",
+   "notes": "The first version.\n\n- A page \"7 Days to Die\" on every server that runs the game: running or not, who is on, day and time in the game, days until the next blood moon,\n  version, world, and in sentences what deserves a look.\n- Every setting of `serverconfig.xml` as a form in plain words. You see each change before it is written, earlier states can come back, and comments\n  and settings this page does not know stay as they are.\n- Players: message, kick, ban with an end, whitelist, administrators with a level, teleport and give items. Through the console while the server\n  runs, through `serveradmin.xml` while it is off.\n- Saved games and random worlds: copies, download, choose, a new game, delete with a way back.\n- Mods from a zip or from an address of an allowed host, looked at before they are unpacked. Switch, delete, bring back.\n- Restarts with warnings and at fixed times, which stay clear of the night of the blood moon, and a reminder for the players on that day.\n- Seven languages: English, Arabic, German, French, Spanish, Russian, Chinese.",
+   "panel": "^2.0",
+   "sha256": "45160b5e85faf16905d34629ba878772a4f67780ade81f699dc207bdf14d2455",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/sevendays/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/sevendays",
+   "time": 1798455842
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-28",
    "description": "People sign in to the panel with an account they already have: Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam or your own OpenID Connect or OAuth 2 provider. Or with a passkey.",
    "file": "https://github.com/byteprinthq/signin/releases/download/v1.1.0/signin-1.1.0.byp",
    "id": "signin",
