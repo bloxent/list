@@ -590,7 +590,7 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Tell people about news, planned work and trouble where they look anyway, and show guests on a status page what answers: nodes, websites, ports and game servers.",
-   "file": "https://github.com/bloxent/news/releases/download/v1.1.0/news-1.1.0.byp",
+   "file": "https://github.com/bloxent/news/releases/download/v1.1.1/news-1.1.1.blx",
    "id": "news",
    "keywords": [
     "announcements",
@@ -603,13 +603,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "News",
-   "notes": "- The status page also watches websites, TCP ports, Minecraft Java and Bedrock servers and game servers of this panel, each with the last 90 days as a bar\n- Everything on the status page has its own order, name and group. \"Try it now\" asks once before anything is saved\n- A website can be asked for a certain answer or a word. Fourteen days before its certificate ends, administrators get one note\n- A badge and a small box for your own website, with language and light or dark in the address. You say which websites may show the box\n- Guests can ask for emails on the status page: with a confirmation, one press to end it, and limits. Off until you switch it on\n- An address of its own for the status page can be named; links lead there\n- A countdown to planned work in the notes and beside the server in the list\n- Texts to use again, with all languages, tags and the length of the work\n- A note to one person or several chosen ones. Nobody else reads it, not even another administrator\n- For rare cases a banner or a dialog, once for each person\n- Up to three tags beside the title, seven of them in all languages\n- Dialogs in Arabic stand from right to left as a whole\n- Fixed: the status page, its feed and its JSON keep no address that a visitor sent as the name of the panel\n- Fixed: an administrator who closed a note on the server of somebody else saw it again",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "b8e4b08798aee7d037ddaef7caba6a6e279a3d81e170f28d4438bde5d4174e1d",
-   "version": "1.1.0",
+   "sha256": "ac0bcd5bdc0bd0276c105748c0e6c1925c51f3e5699b6911fa868543b3125df8",
+   "version": "1.1.1",
    "icon": "https://raw.githubusercontent.com/bloxent/news/main/art/icon.png",
    "source": "https://github.com/bloxent/news",
-   "time": 1798363215
+   "time": 1798498458
   },
   {
    "author": "Zrzur",
@@ -631,7 +631,7 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Your own pages for the panel: imprint, privacy, terms, rules and help, linked where people look, with agreement when you ask for it.",
-   "file": "https://github.com/bloxent/pages/releases/download/v1.1.1/pages-1.1.1.byp",
+   "file": "https://github.com/bloxent/pages/releases/download/v1.1.2/pages-1.1.2.blx",
    "id": "pages",
    "keywords": [
     "imprint",
@@ -642,13 +642,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Pages",
-   "notes": "- Smaller pages: the extension no longer brings its own copy of the request library",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "cb0348b23e0eb14b46f50e9e43526872916e4a4015ac4b7a1a21a39f19e47640",
-   "version": "1.1.1",
+   "sha256": "96ee1d98c62a6983945aa421cff100efdd3ac13733a4dca47177a2811800eefa",
+   "version": "1.1.2",
    "icon": "https://raw.githubusercontent.com/bloxent/pages/main/art/icon.png",
    "source": "https://github.com/bloxent/pages",
-   "time": 1798283182
+   "time": 1798498544
   },
   {
    "author": "Zrzur",
@@ -786,17 +786,17 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Claim the server, see how it is, keep its saves safe and change its settings, through the game's own API.",
-   "file": "https://github.com/bloxent/satisfactorytools/releases/download/v1.0.2/satisfactorytools-1.0.2.byp",
+   "file": "https://github.com/bloxent/satisfactorytools/releases/download/v1.0.3/satisfactorytools-1.0.3.blx",
    "id": "satisfactorytools",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Tools for Satisfactory",
-   "notes": "- Every page of the panel starts faster: the addresses of Tools for Satisfactory are only read when somebody asks for them",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "28f9d3e591517e1215ae1843275f801b45a3c0d6fe669eee1d10298056e5e060",
-   "version": "1.0.2",
+   "sha256": "94912fd2d336b867200afbd387a97183aff99683f01e6b23218926711e743393",
+   "version": "1.0.3",
    "icon": "https://raw.githubusercontent.com/bloxent/satisfactorytools/main/art/icon.png",
    "source": "https://github.com/bloxent/satisfactorytools",
-   "time": 1798249856
+   "time": 1798498687
   },
   {
    "author": "Zrzur",
