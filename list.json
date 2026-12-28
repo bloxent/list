@@ -265,7 +265,7 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Folders beside the list, tabs, archives, tables, NBT and databases in the browser, large uploads that go on after a break, search and earlier versions.",
-   "file": "https://github.com/byteprinthq/files/releases/download/v2.0.1/files-2.0.1.byp",
+   "file": "https://github.com/byteprinthq/files/releases/download/v2.0.2/files-2.0.2.byp",
    "id": "files",
    "keywords": [
     "files",
@@ -281,13 +281,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Files",
-   "notes": "- In Arabic the two lines of a file in the list of the largest files begin on the same side\n- On a phone the folder of a search result stands on a line of its own and is no longer cut off",
+   "notes": "- In a CSV table every heading stands exactly above its column\n- At the bottom of our own pages stands whose work this is",
    "panel": "^2.0",
-   "sha256": "4e3aa9c85dba5f55486be7556eeece1dbd95758c3dc9b7a173cb0dd3d14ec848",
-   "version": "2.0.1",
+   "sha256": "1968f11e5d05eb5cec3135d8e3c21a15b8f83cd1b06b13c18d56f0e8ee14b108",
+   "version": "2.0.2",
    "icon": "https://raw.githubusercontent.com/byteprinthq/files/main/art/icon.png",
    "source": "https://github.com/byteprinthq/files",
-   "time": 1798270483
+   "time": 1798465872
   },
   {
    "author": "Zrzur",
