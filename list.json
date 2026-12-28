@@ -345,17 +345,17 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "What servers and nodes used over hours, days and weeks, and what follows from it.",
-   "file": "https://github.com/byteprinthq/insights/releases/download/v1.0.3/insights-1.0.3.byp",
+   "file": "https://github.com/byteprinthq/insights/releases/download/v1.1.0/insights-1.1.0.byp",
    "id": "insights",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Insights",
-   "notes": "- Pages stand sooner: the words are part of the page and no longer asked for at the panel",
+   "notes": "- The week as a picture: every hour of the week, averaged over the last four, for people or processor. It says when the server is fullest and which hour is good for a restart, in your own time zone\n- How smoothly Minecraft runs: ticks in a second, entities and, on Paper, loaded chunks. Off until you switch it on for a server, because each question leaves lines in its console\n- Figures of our other extensions stand on the page, too, such as people and frame rate of Palworld\n- For other extensions: ask for the figures of a server, hand in own ones, and place the state and the chart of the last 24 hours on any page with one line",
    "panel": "^2.0",
-   "sha256": "ea9e74bc8c0fa70bee75d1f17d9b04ccb9c39e98cb46524c8742e02bbd369839",
-   "version": "1.0.3",
+   "sha256": "a9bd3a6b4376215f2121fb6c94a5d4497398f3ca690f88be1784a7154981569f",
+   "version": "1.1.0",
    "icon": "https://raw.githubusercontent.com/byteprinthq/insights/main/art/icon.png",
    "source": "https://github.com/byteprinthq/insights",
-   "time": 1798214699
+   "time": 1798421928
   },
   {
    "author": "Zrzur",
