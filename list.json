@@ -431,6 +431,22 @@
   {
    "author": "Zrzur",
    "date": "2026-12-28",
+   "description": "Why is my Minecraft server slow, and what do I do? One clear answer, a picture of what fills each tick, the causes with their evidence, speed settings as a form with a way back, measurements before and after, and the slow moments of the last days.",
+   "file": "https://github.com/byteprinthq/lag/releases/download/v1.0.0/lag-1.0.0.byp",
+   "id": "lag",
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Lag",
+   "notes": "- **Now:** one answer in plain words, the tick as a picture (what fills the 50 milliseconds, and what reaches out past them), the causes with their evidence, and what is only an idea.\n- **Speed settings:** 30 settings of the server as a form with what each costs the players, three ready sets and our suggestion for this server, always as a list of changes first, and a way back.\n- **Start of Java:** the flags PaperMC recommends, where the egg allows it.\n- **Before and after:** two measurements side by side, honest when the difference is within the noise or other players were there.\n- **Slow moments:** a watch that notes them, a line of the last days, each moment as it was, and what they have in common.\n- **For administrators:** which servers are slow, and whether the machines are full.",
+   "panel": "^2.0",
+   "sha256": "52f661e2a6a114ac88109a974855b81186b306bb98e0b2c3b43db1fbb16d5413",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/lag/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/lag",
+   "time": 1798470790
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-28",
    "description": "The whole panel in seven languages, right to left for Arabic, and every text yours to change.",
    "file": "https://github.com/byteprinthq/languages/releases/download/v1.0.4/languages-1.0.4.byp",
    "id": "languages",
