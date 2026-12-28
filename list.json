@@ -19,7 +19,7 @@
    "panel": "^2.0",
    "sha256": "dcd21d2d9faa2b1ea10988c90b92dda13ed4290763090ab175927fbc37eb4e21",
    "version": "1.0.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/aiaccess/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/aiaccess/main/art/icon.png",
    "source": "https://github.com/byteprinthq/aiaccess",
    "time": 1798423421
   },
@@ -35,7 +35,7 @@
    "panel": "^2.0",
    "sha256": "d47219a773c96a05c0ea43eddf198e8bcc45885e2b4505a55f991cee88d37d42",
    "version": "1.1.1",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/alerts/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/alerts/main/art/icon.png",
    "source": "https://github.com/byteprinthq/alerts",
    "time": 1798270161
   },
@@ -60,7 +60,7 @@
    "panel": "^2.0",
    "sha256": "b0d3d6da55b64f4cdf3df7113ed02aa8fd923f108da26dd84e8ef21cddb8e158",
    "version": "1.0.3",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/apps/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/apps/main/art/icon.png",
    "source": "https://github.com/byteprinthq/apps",
    "time": 1798282289
   },
@@ -76,7 +76,7 @@
    "panel": "^2.0",
    "sha256": "0c8475180c7e86350cfb60fea4c1b8d323388cc17542c05d6ac052bb129e4475",
    "version": "1.0.4",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/arktools/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/arktools/main/art/icon.png",
    "source": "https://github.com/byteprinthq/arktools",
    "time": 1798304873
   },
@@ -92,7 +92,7 @@
    "panel": "^2.0",
    "sha256": "c3393cfd3a2687c25a199e35e909b29a6a983d301dcbe944f6e7c4d58353b66d",
    "version": "1.2.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/automation/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/automation/main/art/icon.png",
    "source": "https://github.com/byteprinthq/automation",
    "time": 1798372098
   },
@@ -108,7 +108,7 @@
    "panel": "^2.0",
    "sha256": "092da39d87ecc5d4e7f47e3746e7404073e38e48d3a797c2bf18bd39bf47e02b",
    "version": "1.1.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/backups-plus/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/backups-plus/main/art/icon.png",
    "source": "https://github.com/byteprinthq/backups-plus",
    "time": 1798421396
   },
@@ -134,7 +134,7 @@
    "panel": "^2.0",
    "sha256": "8826cf2a5dac20ea3477c84faca611beaa4f63a3032e5061888fdb7c13872f6d",
    "version": "1.0.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/botstudio/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/botstudio/main/art/icon.png",
    "source": "https://github.com/byteprinthq/botstudio",
    "time": 1798213124
   },
@@ -150,7 +150,7 @@
    "panel": "^2.0",
    "sha256": "dc5abee6067f8272c88675a038febe9d421f6a2fda2ee58704e24ece436ec1f8",
    "version": "1.0.3",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/cfxtools/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/cfxtools/main/art/icon.png",
    "source": "https://github.com/byteprinthq/cfxtools",
    "time": 1798282583
   },
@@ -166,7 +166,7 @@
    "panel": "^2.0",
    "sha256": "299d820ee395c13475ac92e14aadd38ff35b533a61169812891b6411622d42de",
    "version": "1.1.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/commands/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/commands/main/art/icon.png",
    "source": "https://github.com/byteprinthq/commands",
    "time": 1798465382
   },
@@ -182,7 +182,7 @@
    "panel": "^2.0",
    "sha256": "69a3c5cd380d0eecea5f1242824578dd618912b9a6e5c913daeaca024d579093",
    "version": "1.0.4",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/config/main/art/icon.webp",
+   "icon": "https://raw.githubusercontent.com/bloxent/config/main/art/icon.webp",
    "source": "https://github.com/byteprinthq/config",
    "time": 1798283025
   },
@@ -198,7 +198,7 @@
    "panel": "^2.0",
    "sha256": "c558695dd5d867f05e6d665109f66a4300f1c000a155968be2c8f9eae72dbbce",
    "version": "1.0.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/cs2/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/cs2/main/art/icon.png",
    "source": "https://github.com/byteprinthq/cs2",
    "time": 1798454831
   },
@@ -225,7 +225,7 @@
    "panel": "^2.0",
    "sha256": "518b8ec42fe774d39508ea0bd08b5a5afe20cb639d1472e722cee9954f21f1a2",
    "version": "2.0.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/databases-plus/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/databases-plus/main/art/icon.png",
    "source": "https://github.com/byteprinthq/databases-plus",
    "time": 1798469565
   },
@@ -241,7 +241,7 @@
    "panel": "^2.0",
    "sha256": "32102df67096fc3d043ee36990eff8505c6dd863b391372d735303af070178aa",
    "version": "1.0.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/dontstarve/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/dontstarve/main/art/icon.png",
    "source": "https://github.com/byteprinthq/dontstarve",
    "time": 1798470294
   },
@@ -257,7 +257,7 @@
    "panel": "^2.0",
    "sha256": "88c62a563453391815f2ad5a91607ef2997c4b0c18a867ec54ccf89853fa4a24",
    "version": "1.1.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/eggs/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/eggs/main/art/icon.png",
    "source": "https://github.com/byteprinthq/eggs",
    "time": 1798314768
   },
@@ -273,7 +273,7 @@
    "panel": "^2.0",
    "sha256": "94462f163e6fdf7c8a84d557d9236d5236c6f7fc7a1674c3fb4bbbefa21ff5f1",
    "version": "1.0.1",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/factorio/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/factorio/main/art/icon.png",
    "source": "https://github.com/byteprinthq/factorio",
    "time": 1798309483
   },
@@ -301,7 +301,7 @@
    "panel": "^2.0",
    "sha256": "1968f11e5d05eb5cec3135d8e3c21a15b8f83cd1b06b13c18d56f0e8ee14b108",
    "version": "2.0.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/files/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/files/main/art/icon.png",
    "source": "https://github.com/byteprinthq/files",
    "time": 1798465872
   },
@@ -323,7 +323,7 @@
    "panel": "^2.0",
    "sha256": "a11e1919096a64b7cbf9b74da0155db8a3ad77a786c6d25ee2c22ebb262c828b",
    "version": "1.1.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/fleet/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/fleet/main/art/icon.png",
    "source": "https://github.com/byteprinthq/fleet",
    "time": 1798220038
   },
@@ -339,7 +339,7 @@
    "panel": "^2.0",
    "sha256": "29b9b91d0700405ef78f46cde7da575351e6a23053aa99e70eded67eb79d895d",
    "version": "1.0.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/garrysmod/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/garrysmod/main/art/icon.png",
    "source": "https://github.com/byteprinthq/garrysmod",
    "time": 1798457816
   },
@@ -362,7 +362,7 @@
    "panel": "^2.0",
    "sha256": "f49373dcb4b27a7d9bb186ce2342ca1111c9dafb4b5268feacf701d4b0dedb65",
    "version": "1.1.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/helper/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/helper/main/art/icon.png",
    "source": "https://github.com/byteprinthq/helper",
    "time": 1798269748
   },
@@ -385,7 +385,7 @@
    "panel": "^2.0",
    "sha256": "bf9700bbd77743ebcf26621eb574c56685b90aa3a9dd3b9018846c1949d5b259",
    "version": "1.0.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/hooks/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/hooks/main/art/icon.png",
    "source": "https://github.com/byteprinthq/hooks",
    "time": 1798218931
   },
@@ -408,7 +408,7 @@
    "panel": "^2.0",
    "sha256": "3db728e37fc4ab1b9936f1e0dab1027474445aa4cf22e78d688e425314aa954c",
    "version": "1.0.3",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/importer/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/importer/main/art/icon.png",
    "source": "https://github.com/byteprinthq/importer",
    "time": 1798311110
   },
@@ -424,7 +424,7 @@
    "panel": "^2.0",
    "sha256": "a9bd3a6b4376215f2121fb6c94a5d4497398f3ca690f88be1784a7154981569f",
    "version": "1.1.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/insights/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/insights/main/art/icon.png",
    "source": "https://github.com/byteprinthq/insights",
    "time": 1798421928
   },
@@ -440,7 +440,7 @@
    "panel": "^2.0",
    "sha256": "52f661e2a6a114ac88109a974855b81186b306bb98e0b2c3b43db1fbb16d5413",
    "version": "1.0.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/lag/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/lag/main/art/icon.png",
    "source": "https://github.com/byteprinthq/lag",
    "time": 1798470790
   },
@@ -456,7 +456,7 @@
    "panel": "^2.0",
    "sha256": "b2b107fc7c9680c5a14891e011e162b2eb86bcce9cf1048df9e51eb64ff8e607",
    "version": "1.0.4",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/languages/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/languages/main/art/icon.png",
    "source": "https://github.com/byteprinthq/languages",
    "time": 1798266387
   },
@@ -472,7 +472,7 @@
    "panel": "^2.0",
    "sha256": "b5f4a4bf823ed40acb532ae2bf0e149b0fcd23822f8472b5684f87305eaef5cb",
    "version": "1.0.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/library/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/library/main/art/icon.png",
    "source": "https://github.com/byteprinthq/library",
    "time": 1798179085
   },
@@ -495,7 +495,7 @@
    "panel": "^2.0",
    "sha256": "ede1ccab62095ab3ad057b8508610ed7f7f66968957769c2f54f5ec25fb4bd40",
    "version": "1.1.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/logs/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/logs/main/art/icon.png",
    "source": "https://github.com/byteprinthq/logs",
    "time": 1798268943
   },
@@ -521,7 +521,7 @@
    "panel": "^2.0",
    "sha256": "548f464faaf66926ba8d2fd61637911c116f211a55a180970498cce9f7a9c3a8",
    "version": "1.3.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/market/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/market/main/art/icon.png",
    "source": "https://github.com/byteprinthq/market",
    "time": 1798468824
   },
@@ -543,7 +543,7 @@
    "panel": "^2.0",
    "sha256": "7769f7d5344912f4cc049c7a0f1bb27742feb2abe31e650fa183575f19326087",
    "version": "1.0.4",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/motd/main/art/icon.webp",
+   "icon": "https://raw.githubusercontent.com/bloxent/motd/main/art/icon.webp",
    "source": "https://github.com/byteprinthq/motd",
    "time": 1798315456
   },
@@ -559,7 +559,7 @@
    "panel": "^2.0",
    "sha256": "bf7dbf055078b51e81a4732e7e898541b99f4086a7137f6480ff1e19c15b26b1",
    "version": "1.1.3",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/network/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/network/main/art/icon.png",
    "source": "https://github.com/byteprinthq/network",
    "time": 1798210150
   },
@@ -584,7 +584,7 @@
    "panel": "^2.0",
    "sha256": "b8e4b08798aee7d037ddaef7caba6a6e279a3d81e170f28d4438bde5d4174e1d",
    "version": "1.1.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/news/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/news/main/art/icon.png",
    "source": "https://github.com/byteprinthq/news",
    "time": 1798363215
   },
@@ -600,7 +600,7 @@
    "panel": "^2.0",
    "sha256": "7541a349e0e68d760a8e57cfdd13eb7eaa0b348fbc3b48fba5b81c713f593713",
    "version": "1.5.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/node/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/node/main/art/icon.png",
    "source": "https://github.com/byteprinthq/node",
    "time": 1798421240
   },
@@ -623,7 +623,7 @@
    "panel": "^2.0",
    "sha256": "cb0348b23e0eb14b46f50e9e43526872916e4a4015ac4b7a1a21a39f19e47640",
    "version": "1.1.1",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/pages/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/pages/main/art/icon.png",
    "source": "https://github.com/byteprinthq/pages",
    "time": 1798283182
   },
@@ -639,7 +639,7 @@
    "panel": "^2.0",
    "sha256": "5759936bc42a3db3ed92552a717acdbbfcf418f6fe68c23c602f1e99bae66b42",
    "version": "1.1.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/palworld/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/palworld/main/art/icon.png",
    "source": "https://github.com/byteprinthq/palworld",
    "time": 1798422234
   },
@@ -662,7 +662,7 @@
    "panel": "^2.0",
    "sha256": "947bc7395af9d1e15136310bfb74aa4e52ff7307bbb2270e59d500d7e0bc5564",
    "version": "1.0.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/planner/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/planner/main/art/icon.png",
    "source": "https://github.com/byteprinthq/planner",
    "time": 1798195556
   },
@@ -684,7 +684,7 @@
    "panel": "^2.0",
    "sha256": "0c5090972aaa0be6815af6801ee3656a4b80ab493961608604a103af7d9f4ad0",
    "version": "2.0.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/plans/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/plans/main/art/icon.png",
    "source": "https://github.com/byteprinthq/plans",
    "time": 1798255911
   },
@@ -700,7 +700,7 @@
    "panel": "^2.0",
    "sha256": "5ad0be3c82c81f6020b73ea5c64e94a93f089b02fb13fb6469330cab433013b1",
    "version": "1.4.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/players/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/players/main/art/icon.png",
    "source": "https://github.com/byteprinthq/players",
    "time": 1798466286
   },
@@ -723,7 +723,7 @@
    "panel": "^2.0",
    "sha256": "0a26003ded1d88547e48f48ee5d585b02e4d904de8d0803534112798f20742f7",
    "version": "1.0.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/proxy/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/proxy/main/art/icon.png",
    "source": "https://github.com/byteprinthq/proxy",
    "time": 1798179097
   },
@@ -739,7 +739,7 @@
    "sha256": "50f32495bacc8e2fdb4eee93329c383c6d15e2203c87383a2d724c6be0106ec0",
    "type": "theme",
    "version": "2.4.5",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/roost/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/roost/main/art/icon.png",
    "source": "https://github.com/byteprinthq/roost",
    "time": 1798314936
   },
@@ -755,7 +755,7 @@
    "panel": "^2.0",
    "sha256": "44c25eb7721c403522c1069e91c99369304dab6acd7714c7841b9ac1a0df6a07",
    "version": "1.1.1",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/rusttools/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/rusttools/main/art/icon.png",
    "source": "https://github.com/byteprinthq/rusttools",
    "time": 1798288895
   },
@@ -771,7 +771,7 @@
    "panel": "^2.0",
    "sha256": "28f9d3e591517e1215ae1843275f801b45a3c0d6fe669eee1d10298056e5e060",
    "version": "1.0.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/satisfactorytools/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/satisfactorytools/main/art/icon.png",
    "source": "https://github.com/byteprinthq/satisfactorytools",
    "time": 1798249856
   },
@@ -787,7 +787,7 @@
    "panel": "^2.0",
    "sha256": "764f6b03d1c21d3a2571125655fb7a2f99c90cd63b8d1bcef89244775b4afee0",
    "version": "1.0.5",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/saves/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/saves/main/art/icon.png",
    "source": "https://github.com/byteprinthq/saves",
    "time": 1798306233
   },
@@ -803,7 +803,7 @@
    "panel": "^2.0",
    "sha256": "6d130bbd5cf2f48790d12978d8a0d87ca44829e3f713ad708f8efee7fa89e662",
    "version": "1.0.3",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/scanner/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/scanner/main/art/icon.png",
    "source": "https://github.com/byteprinthq/scanner",
    "time": 1798263532
   },
@@ -826,7 +826,7 @@
    "panel": "^2.0",
    "sha256": "cb99a2bf55bf102fb033f69ad167b575b0f7699c302049deb691bbcba95294f1",
    "version": "1.0.1",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/seasons/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/seasons/main/art/icon.png",
    "source": "https://github.com/byteprinthq/seasons",
    "time": 1798179133
   },
@@ -842,7 +842,7 @@
    "panel": "^2.0",
    "sha256": "45160b5e85faf16905d34629ba878772a4f67780ade81f699dc207bdf14d2455",
    "version": "1.0.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/sevendays/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/sevendays/main/art/icon.png",
    "source": "https://github.com/byteprinthq/sevendays",
    "time": 1798455842
   },
@@ -869,7 +869,7 @@
    "panel": "^2.0",
    "sha256": "00493fa3ac6caea6427eac37d0d2bcfa1fc7a16896fbdfd8d8210b8cec340e95",
    "version": "1.1.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/signin/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/signin/main/art/icon.png",
    "source": "https://github.com/byteprinthq/signin",
    "time": 1798287847
   },
@@ -891,7 +891,7 @@
    "panel": "^2.0",
    "sha256": "e27978fbb9ea89f61bf35388560f57fc3ff0e784a11552d1acf819842342e90a",
    "version": "1.1.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/signup/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/signup/main/art/icon.png",
    "source": "https://github.com/byteprinthq/signup",
    "time": 1798267983
   },
@@ -913,7 +913,7 @@
    "panel": "^2.0",
    "sha256": "99b8a22c833f2a683f5a1fd2f7d7ee487bd7b988bdb538a8f392ed01eca546b0",
    "version": "1.0.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/splitter/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/splitter/main/art/icon.png",
    "source": "https://github.com/byteprinthq/splitter",
    "time": 1798179104
   },
@@ -936,7 +936,7 @@
    "panel": "^2.0",
    "sha256": "fe91ce5caec6136a3bdaf39213bb3730079757974d40729d8d0e595b0dbbae44",
    "version": "1.0.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/staff/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/staff/main/art/icon.png",
    "source": "https://github.com/byteprinthq/staff",
    "time": 1798248107
   },
@@ -958,7 +958,7 @@
    "panel": "^2.0",
    "sha256": "361ead74f8dda69129b2859623bf819a8e3bae694705a2e51739fef5229f80f6",
    "version": "1.0.2",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/subdomains/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/subdomains/main/art/icon.png",
    "source": "https://github.com/byteprinthq/subdomains",
    "time": 1798179095
   },
@@ -980,7 +980,7 @@
    "panel": "^2.0",
    "sha256": "6b6c2ca2cbe69876e532061d385e052abc817e6981d2f8ddd66618c7ecd2aeeb",
    "version": "1.1.3",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/support/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/support/main/art/icon.png",
    "source": "https://github.com/byteprinthq/support",
    "time": 1798281364
   },
@@ -1002,7 +1002,7 @@
    "panel": "^2.0",
    "sha256": "87a98439da32cb34fd969e582df4fef5fb2b3d196c923175122685a550f0e5e9",
    "version": "1.0.1",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/templates/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/templates/main/art/icon.png",
    "source": "https://github.com/byteprinthq/templates",
    "time": 1798270782
   },
@@ -1018,7 +1018,7 @@
    "panel": "^2.0",
    "sha256": "9799533b5512ac0e233a52a702a7aa4e39375087618c6516342ee712647bfc0a",
    "version": "1.1.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/terraria/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/terraria/main/art/icon.png",
    "source": "https://github.com/byteprinthq/terraria",
    "time": 1798422081
   },
@@ -1034,7 +1034,7 @@
    "panel": "^2.0",
    "sha256": "1d1005a60c66fac5f03668a743eca8e5f46b420dcacc5e443065f831adeb9352",
    "version": "1.1.1",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/trash/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/trash/main/art/icon.png",
    "source": "https://github.com/byteprinthq/trash",
    "time": 1798256466
   },
@@ -1050,7 +1050,7 @@
    "panel": "^2.0",
    "sha256": "7fb6e5ffd60fe74268ba7aecf6237867d5305180c91e7dff9fcc1c162736b8d3",
    "version": "1.0.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/valheim/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/valheim/main/art/icon.png",
    "source": "https://github.com/byteprinthq/valheim",
    "time": 1798468248
   },
@@ -1066,7 +1066,7 @@
    "panel": "^2.0",
    "sha256": "69fd67a2218578a2e04cbf0553bf3e3c8a96c1ecb52ebc41e079b371e63be936",
    "version": "1.3.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/versions/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/versions/main/art/icon.png",
    "source": "https://github.com/byteprinthq/versions",
    "time": 1798468044
   },
@@ -1082,7 +1082,7 @@
    "panel": "^2.0",
    "sha256": "e7aac3e7d9e973438cc882196daa3679e2f4d925dfbbc0f1d895b39d44698f85",
    "version": "1.1.1",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/worlds/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/worlds/main/art/icon.png",
    "source": "https://github.com/byteprinthq/worlds",
    "time": 1798471975
   },
@@ -1098,7 +1098,7 @@
    "panel": "^2.0",
    "sha256": "8049b5b40ad83c1dcb5a4a6ac2f809307e1037665fa439c8e8fe8569c2c16363",
    "version": "1.0.4",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/zomboidtools/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/zomboidtools/main/art/icon.png",
    "source": "https://github.com/byteprinthq/zomboidtools",
    "time": 1798306991
   },
@@ -1114,18 +1114,18 @@
    "panel": "^2.0",
    "sha256": "c8dae7f89f8a9c47f413c618605c59d5007c3aea651a1bff413d7970e2f6e57f",
    "version": "2.0.0",
-   "icon": "https://raw.githubusercontent.com/byteprinthq/zrzurbot/main/art/icon.png",
+   "icon": "https://raw.githubusercontent.com/bloxent/zrzurbot/main/art/icon.png",
    "source": "https://github.com/byteprinthq/zrzurbot",
    "time": 1798288114
   }
  ],
  "format": 1,
  "byteprint": {
-  "version": "0.6.0",
-  "file": "https://github.com/byteprinthq/byteprint/releases/download/v0.6.0/byteprint-0.6.0.pteroext",
-  "sha256": "fb35ba1a346178d2721fe272a34554cb46dbe4e25f9e8f1076a8d9db4fe72be3",
+  "version": "0.7.0",
+  "file": "https://github.com/byteprinthq/byteprint/releases/download/v0.7.0/bloxent-0.7.0.pteroext",
+  "sha256": "1055fb2c847b96ec769b771fc26373d868083ffb355c688f3132b902f25331e6",
   "date": "2026-12-28",
-  "notes": "**For everybody**\n\n- **Health**, a new tab of the page Byteprint: whether the database, the cache, background work, the scheduler, mail and the disk work, whether the panel can\n  write its files, and what extensions are doing right now. In plain words, and it changes nothing\n- **Log**, beside it: the panel's own log, newest first, to search and to filter. Passwords, keys, tokens and addresses are taken out before the panel sends it\n- An extension of **another author** with the same name no longer replaces yours without asking, neither in the terminal nor on the page\n- When the file of an extension's page does not arrive, its page says so and opens by itself once the file is there, instead of staying empty\n- A list or a download that answers \"busy\" for a moment is asked again before `byp` or the page gives up, and `byp` says that it was busy\n- Somebody who opened the panel in the second an update stopped it no longer switches off the good version that came back\n- `byp doctor` keeps hints apart from faults. A panel with hints only is healthy\n\n**For builders**\n\n- **Mistakes in PHP stop `byp validate`, `byp build` and `byp package`**, with file and line. Without PHP on your computer `byp lab` or the image of the panel\n  reads it. A file that stops the panel at the start is named with its line too\n- **`byp build` also checks the types now**, as `byp package` always did. An extension that built with mistakes in its types stops there\n- TypeScript names the file in your own folder. The version, the rights, the class of the provider and your own classes behind `use` are checked too\n- **Languages**: `data.languages` in `conf.yml`, one file for each, for pages, PHP, the settings and the menu"
+  "notes": "- **Byteprint is called Bloxent now, and `byp` is `blx`.** Only the name changes. Your panel, settings, extensions, rights, backups and restore points stay where they are\n- After `byp self-update` the program is `blx`, and `byp` goes on working as another name of it. So do `BYP_HOME` and the other variables, and packages that end in `.byp`\n- New packages end in `.blx`. The page of the panel takes `.blx`, `.byp`, `.pteroext` and `.zip`\n- An extension that was installed from `github.com/byteprinthq` gets its updates from `github.com/bloxent`, without a question. No other name on GitHub is treated like that\n- Fixed: an extension installed straight from its GitHub address was not updated when the list offers it from that very project; `update` said that it came from another place\n- The page of the panel is `bloxent` wherever you type or read a name: `blx remove bloxent`, `undo`, `update`, `install`, `show`, `on`, `off`, `query`. `byteprint`\n  goes on working, and `--json` still answers with it, because the panel knows the page by it\n- `blx install bloxent` and `blx update bloxent` bring the page that belongs to this `blx`, and nothing else\n- For builders: the library is `$bloxent` in views, scripts and all guides, and its classes are also there as `Bloxent\\Runtime\\...`. `$byteprint`, `$blueprint` and\n  `Byteprint\\Runtime\\...` are the same things and stay\n- New projects are made in `.bloxent`, and `blx init --ci` writes `.github/workflows/bloxent.yml`. A project that has the older ones keeps them\n- What keeps its old name inside, and why, is in [docs/old-names.md](docs/old-names.md)\n- At the bottom of every page of the panel stands \"Bloxent by Zrzur\", once, with every look"
  },
  "kits": [
   {
