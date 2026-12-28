@@ -189,6 +189,22 @@
   {
    "author": "Zrzur",
    "date": "2026-12-28",
+   "description": "Everything a Counter-Strike 2 server needs in one place: maps and modes, players, settings as a form, Metamod and CounterStrikeSharp with their plugins, admins, and the plugin line back after every update.",
+   "file": "https://github.com/byteprinthq/cs2/releases/download/v1.0.0/cs2-1.0.0.byp",
+   "id": "cs2",
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Counter-Strike 2",
+   "notes": "- First version: overview, maps and modes, players, settings, plugins and admins of a Counter-Strike 2 server, on one page.\n- The line that loads Metamod goes back into gameinfo.gi with one press, or by itself after every update of the game.\n- Metamod, CounterStrikeSharp and plugins from their releases on GitHub or from an uploaded archive, checked before they are unpacked.\n- Every change to a file can be taken back.\n- In English, Arabic, German, French, Spanish, Russian and Chinese.",
+   "panel": "^2.0",
+   "sha256": "c558695dd5d867f05e6d665109f66a4300f1c000a155968be2c8f9eae72dbbce",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/byteprinthq/cs2/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/cs2",
+   "time": 1798454831
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-28",
    "description": "MySQL, PostgreSQL, MongoDB and Redis for every server, and a desk for them: rows, documents and keys, SQL, import, export, copies by plan.",
    "file": "https://github.com/byteprinthq/databases-plus/releases/download/v2.0.1/databases-plus-2.0.1.byp",
    "id": "databases-plus",
