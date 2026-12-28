@@ -544,17 +544,17 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Everything a Palworld server needs in one place: every setting as a form, players and bans, worlds with a way back, a watch on memory, planned restarts, weekend events and updates.",
-   "file": "https://github.com/byteprinthq/palworld/releases/download/v1.0.1/palworld-1.0.1.byp",
+   "file": "https://github.com/byteprinthq/palworld/releases/download/v1.1.0/palworld-1.1.0.byp",
    "id": "palworld",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Palworld",
-   "notes": "- The panel reacts quicker: the look of the dialogs no longer makes the browser go over the whole page again after every small change on it\n- Quieter in the background: nothing runs on the schedule of the panel while nothing is planned or waiting\n- What asks a node runs in the queue of the panel, no longer inside its schedule: a node that is slow holds up no schedule of a server, and one that does not answer is left alone for a while",
+   "notes": "- Players and frames in a second over the last two days, as two more charts beside the memory\n- Where everybody is: a map with the numbers of the map in the game, for whoever may look after the players\n- With our extension Insights the first page shows players, frames, memory and processor of the last 24 hours, seven and 30 days. Without it nothing changes",
    "panel": "^2.0",
-   "sha256": "d2b54dbfea97286ac90a809ef65bb76b9a271699a63997024faa1fa4393ce0a9",
-   "version": "1.0.1",
+   "sha256": "5759936bc42a3db3ed92552a717acdbbfcf418f6fe68c23c602f1e99bae66b42",
+   "version": "1.1.0",
    "icon": "https://raw.githubusercontent.com/byteprinthq/palworld/main/art/icon.png",
    "source": "https://github.com/byteprinthq/palworld",
-   "time": 1798291776
+   "time": 1798422234
   },
   {
    "author": "Zrzur",
