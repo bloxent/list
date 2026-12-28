@@ -206,7 +206,7 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "MySQL, PostgreSQL, MongoDB and Redis for every server, and a desk for them: rows, documents and keys, SQL, import, export, copies by plan.",
-   "file": "https://github.com/byteprinthq/databases-plus/releases/download/v2.0.1/databases-plus-2.0.1.byp",
+   "file": "https://github.com/byteprinthq/databases-plus/releases/download/v2.0.2/databases-plus-2.0.2.byp",
    "id": "databases-plus",
    "keywords": [
     "database",
@@ -221,13 +221,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Databases",
-   "notes": "- In Arabic a stored English text or JSON keeps its full stops and brackets in place while it is shown or edited\n- \"Use in other servers\" no longer draws an empty box when the owner has no other server",
+   "notes": "- Planned copies can be downloaded and brought back on panels whose scheduler runs as root. What an earlier version left closed is opened by itself\n- At the bottom of the page stands whose work this is",
    "panel": "^2.0",
-   "sha256": "ac418464c3e8ca7f091c6d967a77f6998338e40e43c1a9f9d68ea7e5b42f7038",
-   "version": "2.0.1",
+   "sha256": "518b8ec42fe774d39508ea0bd08b5a5afe20cb639d1472e722cee9954f21f1a2",
+   "version": "2.0.2",
    "icon": "https://raw.githubusercontent.com/byteprinthq/databases-plus/main/art/icon.png",
    "source": "https://github.com/byteprinthq/databases-plus",
-   "time": 1798281972
+   "time": 1798469565
   },
   {
    "author": "Zrzur",
