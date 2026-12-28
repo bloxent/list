@@ -1010,17 +1010,17 @@
    "author": "Zrzur",
    "date": "2026-12-28",
    "description": "Change the software and the version of a Minecraft server in a few clicks, and go back if it goes wrong.",
-   "file": "https://github.com/byteprinthq/versions/releases/download/v1.2.0/versions-1.2.0.byp",
+   "file": "https://github.com/byteprinthq/versions/releases/download/v1.3.0/versions-1.3.0.byp",
    "id": "versions",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Versions",
-   "notes": "- Bedrock Dedicated Server: see which release runs and change to another one, the newest, the preview or any older one by its number\n- Worlds, settings, allowlist, permissions, your add-ons and the modules allowed for scripts stay. The world is copied before another release opens it, and going back brings both\n- Newer Bedrock releases are told the public address of the server, so that players do not get the inner one of the container\n- Mojang's licence is asked for before the download of a Bedrock server. Only a person can agree to it\n- A Java server that is still loading is told to stop again until it hears. Before, a change begun right after the start could end with \"did not stop\"\n- A change that fails while the node is away is put back as soon as the node answers again. Before, it could end with the world still under its other name and say that all was as before. If it really cannot be put back, the page says where the whole world is\n- The world is never put back or renamed while the server runs. When somebody starts the server in the middle of a change, it is stopped first, and what was played is kept in a folder of its own\n- After a restart of the panel a change goes on within minutes. Before, one that was copying a world could stand still for half an hour\n- Deleting a kept world warns whenever the way back still needs it, also after a way back\n- Addresses of sources are checked as they are written before anybody looks them up",
+   "notes": "- Before a change you see by name which plugins and mods fit the new version, which have a newer file that fits, which have none and which nobody knows. One switch brings them along, another switches off those without a fitting file. Going back brings the old ones again. Needs Market 1.3.0\n- A change can take itself back when the server does not start with it. The page says what the console said. It stays as it is when a person has done something meanwhile\n- More software: Pufferfish, Leaves, Spigot, Sponge, Youer, Arclight, BungeeCord, PocketMine-MP and PowerNukkitX\n- A Java server can become a PowerNukkitX server for Bedrock and back again, with its world, plugins and settings put aside in between\n- Your own server software: administrators add a name, addresses, checksums and the Java it needs\n- A clean start: plugins and mods, or the settings in the main folder, are put aside first and come back with the way back\n- The Java image can be chosen by hand, with a warning when it does not suit\n- A line when a newer build is out, and a mark in the menu from a look once a day\n- Unfinished builds are hidden until you ask for them, and a long list of software has a search\n- An install script that ends without a server file no longer counts as done: everything is put back\n- A server that hangs after a crash while it starts is noticed too\n- The box to tick before an older version or the licence can be seen well on dark looks\n- At the bottom of the page stands whose work this is",
    "panel": "^2.0",
-   "sha256": "9deb452a87601010f014b2024b9610d1621b4c405da22b5b05a7eb51a3d9ece4",
-   "version": "1.2.0",
+   "sha256": "69fd67a2218578a2e04cbf0553bf3e3c8a96c1ecb52ebc41e079b371e63be936",
+   "version": "1.3.0",
    "icon": "https://raw.githubusercontent.com/byteprinthq/versions/main/art/icon.png",
    "source": "https://github.com/byteprinthq/versions",
-   "time": 1798316443
+   "time": 1798468044
   },
   {
    "author": "Zrzur",
