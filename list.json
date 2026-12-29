@@ -116,7 +116,7 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "Build and host bots for Zrzur: from the token to online in a few steps, ready modules with forms, and every error in plain words.",
-   "file": "https://github.com/byteprinthq/botstudio/releases/download/v1.0.0/botstudio-1.0.0.byp",
+   "file": "https://github.com/byteprinthq/botstudio/releases/download/v1.0.1/botstudio-1.0.1.byp",
    "id": "botstudio",
    "keywords": [
     "zrzur",
@@ -130,13 +130,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Bot Studio",
-   "notes": "- First version: one card from the token to online, eleven modules with forms, commands without code, a builder for messages with a preview, a place to try the bot, its data, and what is wrong in plain words\n- Two eggs, JavaScript and Python, that also work without Byteprint; the owner of the panel puts them in with one press\n- The invite link asks only for the rights the bot needs\n- The token never reaches the browser or the log of this extension, and is found when it stands in a file\n- Works with Plans, Shop, Templates, Apps and Alerts where they are installed",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "8826cf2a5dac20ea3477c84faca611beaa4f63a3032e5061888fdb7c13872f6d",
-   "version": "1.0.0",
+   "sha256": "8d649a3b7e8f118457e22e01cfe0a40485be9f9dbf9b198a03cf5b1ad3595d63",
+   "version": "1.0.1",
    "icon": "https://raw.githubusercontent.com/bloxent/botstudio/main/art/icon.png",
    "source": "https://github.com/byteprinthq/botstudio",
-   "time": 1798213124
+   "time": 1798522854
   },
   {
    "author": "Zrzur",
@@ -692,7 +692,7 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "A calendar of everything that runs by itself on your servers, schedules in plain words, and planned maintenance from the warning to the check.",
-   "file": "https://github.com/byteprinthq/planner/releases/download/v1.0.0/planner-1.0.0.byp",
+   "file": "https://github.com/byteprinthq/planner/releases/download/v1.0.1/planner-1.0.1.byp",
    "id": "planner",
    "keywords": [
     "calendar",
@@ -703,13 +703,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Planner",
-   "notes": "- First version: a calendar of everything that runs by itself, schedules in plain words, what ran, planned work for one server, many or a whole machine, full\n  hours and spreading them, calendar addresses, and a way for other extensions to put their own times into the calendar.",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "947bc7395af9d1e15136310bfb74aa4e52ff7307bbb2270e59d500d7e0bc5564",
-   "version": "1.0.0",
+   "sha256": "560ea11baa0ed467254c69acf3001b8218af72cd9df91de106b75d8ea7c89059",
+   "version": "1.0.1",
    "icon": "https://raw.githubusercontent.com/bloxent/planner/main/art/icon.png",
    "source": "https://github.com/byteprinthq/planner",
-   "time": 1798195556
+   "time": 1798522965
   },
   {
    "author": "Zrzur",
@@ -984,6 +984,29 @@
    "icon": "https://raw.githubusercontent.com/bloxent/staff/main/art/icon.png",
    "source": "https://github.com/byteprinthq/staff",
    "time": 1798515688
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-29",
+   "description": "The start command in blocks. Each one says what it does and what is wrong with it. Try a change, and what worked comes back by itself.",
+   "file": "https://github.com/byteprinthq/startup/releases/download/v1.0.0/startup-1.0.0.byp",
+   "id": "startup",
+   "keywords": [
+    "startup",
+    "command",
+    "java",
+    "flags",
+    "variables"
+   ],
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Startup",
+   "notes": "- First version. After installing, only administrators change start commands; one switch opens it for others, for all eggs or for one.",
+   "panel": "^2.0",
+   "sha256": "bd1e537f819c552834a5df563f7ea183a0c3eaca95a1a821078f04d8b5b676c0",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/bloxent/startup/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/startup",
+   "time": 1798518473
   },
   {
    "author": "Zrzur",
