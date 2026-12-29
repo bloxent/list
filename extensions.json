@@ -369,7 +369,7 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "Ask why your server does not start and get an answer that fits it. Repairs are shown first and happen only when you press.",
-   "file": "https://github.com/bloxent/helper/releases/download/v1.1.0/helper-1.1.0.byp",
+   "file": "https://github.com/bloxent/helper/releases/download/v1.1.1/helper-1.1.1.blx",
    "id": "helper",
    "keywords": [
     "help",
@@ -380,13 +380,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Helper",
-   "notes": "- With Logs 1.1: the problem Logs found goes along with your question, so you need not explain it\n- See what is sent before you ask, and word for word what was sent below every answer. Passwords, keys and addresses are covered in both\n- A change to a file shows the lines around it, and marks the piece of a line that becomes different\n- For the owner: the prices of the service, the cost of today and this month, the use of each person, and a limit in tokens or money per person and day. It also ends an answer in the middle\n- The owner's page says \"Today\" again where it showed a sentence about the plan\n- The line above the console no longer asks the panel anything on the other pages of a server\n- IP addresses are also covered when they are written as 1[.]2[.]3[.]4, in links or behind the word version; passwords also in sentences and tables\n- A press waits while a backup is being made or another extension changes something on the server, and says so\n- In Arabic, the lines of a file in a proposed change begin at the left, and the numbers of a list stand beside their words\n- An answer that ends after midnight counts for the day of its question\n- The console and every other page react faster: the styles of the dialogs no longer make the browser look through the whole page\n- Cleaning runs inside the panel's planner in small pieces, no longer in two PHP processes of its own, and only when something is over",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "f49373dcb4b27a7d9bb186ce2342ca1111c9dafb4b5268feacf701d4b0dedb65",
-   "version": "1.1.0",
+   "sha256": "e3088b061394db4ccc869d8456b805432d576bc097f0214ec3bfdc1cfdcc95a9",
+   "version": "1.1.1",
    "icon": "https://raw.githubusercontent.com/bloxent/helper/main/art/icon.png",
    "source": "https://github.com/bloxent/helper",
-   "time": 1798269748
+   "time": 1798508810
   },
   {
    "author": "Zrzur",
