@@ -1055,6 +1055,29 @@
   {
    "author": "Zrzur",
    "date": "2026-12-29",
+   "description": "Draw a line from a team to a group of servers, and everybody in it has the right rights. A key lets a guest in for a while, and ends by itself.",
+   "file": "https://github.com/byteprinthq/teams/releases/download/v1.0.0/teams-1.0.0.byp",
+   "id": "teams",
+   "keywords": [
+    "teams",
+    "groups",
+    "subusers",
+    "rights",
+    "guests"
+   ],
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Teams",
+   "notes": "- First version.",
+   "panel": "^2.0",
+   "sha256": "c0dcee565453eca29f4466f57dfe2ba7698b852c8c1ae81527e8a7c5d3b10d89",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/bloxent/teams/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/teams",
+   "time": 1798533895
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-29",
    "description": "Save a finished game server as a template, with its settings, plugins and start, and make new servers from it. Passwords and keys stay out.",
    "file": "https://github.com/byteprinthq/templates/releases/download/v1.0.2/templates-1.0.2.byp",
    "id": "templates",
