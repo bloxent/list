@@ -414,6 +414,22 @@
   {
    "author": "Zrzur",
    "date": "2026-12-29",
+   "description": "Everything a Hytale server needs in one place: the server as one card, settings as forms, worlds with a way back, players with their rights, mods checked against the exact version of the game before an update breaks them, and planned restarts.",
+   "file": "https://github.com/byteprinthq/hytale/releases/download/v1.0.0/hytale-1.0.0.byp",
+   "id": "hytale",
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Hytale",
+   "notes": "- First version: overview, signing in, settings of the server and of each world, players and rights, worlds, mods from Modtale, versions and planned restarts.",
+   "panel": "^2.0",
+   "sha256": "81ea4191df18c3642e70b7b0dfd179b3ecf7dc1996b0709c48324c723dc7b35d",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/bloxent/hytale/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/hytale",
+   "time": 1798536954
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-29",
    "description": "Move a server here from another host: from another panel, SFTP, FTP, an archive or git, with a check at the end.",
    "file": "https://github.com/byteprinthq/importer/releases/download/v1.0.5/importer-1.0.5.byp",
    "id": "importer",
