@@ -769,7 +769,7 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "A map, shop or website of a server gets its own https address. People point their domain to the node, the certificate comes by itself.",
-   "file": "https://github.com/bloxent/proxy/releases/download/v1.0.3/proxy-1.0.3.blx",
+   "file": "https://github.com/bloxent/proxy/releases/download/v1.1.0/proxy-1.1.0.blx",
    "id": "proxy",
    "keywords": [
     "domains",
@@ -780,13 +780,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Web Domains",
-   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours\n- The TXT record that proves a domain is `_bloxent.<your domain>` with `bloxent=<code>` now. The one from before, `_byteprint.<your domain>`, counts as before, so nobody has to change a record",
+   "notes": "- **Please try the tunnel on one name first:** it was tested against a made-up Cloudflare that answers as its documentation says, never with the real one. Domains that lead straight to the machine work as before\n- Cloudflare Tunnel: a web address without an open port on the machine. The owner connects an account once and runs one command on a node; people choose \"Through Cloudflare\" and need no DNS record\n- The token is kept encrypted and never shown again. The machine only gets the key of its own tunnel, with a code that works once\n- Records at Cloudflare that are not ours are never changed. Removing a name, a server or the extension takes ours away\n- A server that moves to another node with a tunnel takes its name along; the old tunnel lets go of it first\n- The command for a machine is only given over https, and taking the program off a machine needs no download\n- What could not be taken away at Cloudflare is noted and tried again; once an hour every tunnel is compared with the list of the panel\n- While Cloudflare is silent, the pages come within a few seconds and say so. A tunnel that was deleted there shows as not set up, and names whose tunnel was taken away say so at once\n- A wrong IP address in the settings is explained in the language of the panel's reader\n- After a move the port is only looked for on the new node, not on one the server still holds on the old one",
    "panel": "^2.0",
-   "sha256": "2855163d9911e22e466024b49bb335c8873f9b4263ab15d3e680801549e3ba09",
-   "version": "1.0.3",
+   "sha256": "21f8e51d39a1396eea419e7f1b5f1a6eb2f753b22d74bccac27c4a1b7bf4ad37",
+   "version": "1.1.0",
    "icon": "https://raw.githubusercontent.com/bloxent/proxy/main/art/icon.png",
    "source": "https://github.com/bloxent/proxy",
-   "time": 1798537211
+   "time": 1798549939
   },
   {
    "author": "Zrzur",
