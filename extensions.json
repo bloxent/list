@@ -1172,17 +1172,17 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "Everything a Valheim server needs in one place: settings and world modifiers as a form, the join code, players and the lists of the game, worlds with a way back, mods from Thunderstore with all they need, and planned restarts.",
-   "file": "https://github.com/bloxent/valheim/releases/download/v1.0.1/valheim-1.0.1.blx",
+   "file": "https://github.com/bloxent/valheim/releases/download/v1.0.2/valheim-1.0.2.blx",
    "id": "valheim",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Valheim",
-   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
+   "notes": "- Reading a large .zip takes next to no memory of the panel any more. On a panel with many extensions the background work could break off over one, and went on only minutes later",
    "panel": "^2.0",
-   "sha256": "ef2a9cea5769624d267f013749fa83898ae0009ab1adb3f4466b6d0026c1c29e",
-   "version": "1.0.1",
+   "sha256": "f7add69d0e64d7482aceff5a8100901b8d8f6b52562c37a6b55c26bee3b8c9fe",
+   "version": "1.0.2",
    "icon": "https://raw.githubusercontent.com/bloxent/valheim/main/art/icon.png",
    "source": "https://github.com/bloxent/valheim",
-   "time": 1798496833
+   "time": 1798545445
   },
   {
    "author": "Zrzur",
