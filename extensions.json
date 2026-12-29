@@ -392,7 +392,7 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "Signed messages to an address of your own for everything that happens on the panel, and an honest address that says whether everything is well.",
-   "file": "https://github.com/bloxent/hooks/releases/download/v1.0.0/hooks-1.0.0.byp",
+   "file": "https://github.com/bloxent/hooks/releases/download/v1.0.1/hooks-1.0.1.blx",
    "id": "hooks",
    "keywords": [
     "webhooks",
@@ -403,13 +403,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Hooks",
-   "notes": "- Signed messages to addresses of your own, for the whole panel or for one server.\n- 161 events with a sentence and an example each, and a way for other extensions to offer theirs.\n- Delivery through the queue: tried again with growing pauses, one lane for each address, limits against floods, dead addresses are switched off and their owner is told.\n- History with the answer, sending again, and trial messages.\n- Two keys at once while you change them, and receivers in PHP, Node, Python and Go.\n- \"Is everything well\": an address for uptime programs with a key or one word for everybody, and one that only says that the panel answers.\n- Messages for a channel on Zrzur.\n- Seven languages.",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "bf9700bbd77743ebcf26621eb574c56685b90aa3a9dd3b9018846c1949d5b259",
-   "version": "1.0.0",
+   "sha256": "eb6fe018608a45c937abbec4bf5b6c31d1e275417dd239f89776fb8f279410c3",
+   "version": "1.0.1",
    "icon": "https://raw.githubusercontent.com/bloxent/hooks/main/art/icon.png",
    "source": "https://github.com/bloxent/hooks",
-   "time": 1798218931
+   "time": 1798537149
   },
   {
    "author": "Zrzur",
@@ -769,7 +769,7 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "A map, shop or website of a server gets its own https address. People point their domain to the node, the certificate comes by itself.",
-   "file": "https://github.com/bloxent/proxy/releases/download/v1.0.2/proxy-1.0.2.byp",
+   "file": "https://github.com/bloxent/proxy/releases/download/v1.0.3/proxy-1.0.3.blx",
    "id": "proxy",
    "keywords": [
     "domains",
@@ -780,13 +780,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Web Domains",
-   "notes": "- Every page of the panel starts faster: the addresses of Web Domains are only read when somebody asks for them",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours\n- The TXT record that proves a domain is `_bloxent.<your domain>` with `bloxent=<code>` now. The one from before, `_byteprint.<your domain>`, counts as before, so nobody has to change a record",
    "panel": "^2.0",
-   "sha256": "0a26003ded1d88547e48f48ee5d585b02e4d904de8d0803534112798f20742f7",
-   "version": "1.0.2",
+   "sha256": "2855163d9911e22e466024b49bb335c8873f9b4263ab15d3e680801549e3ba09",
+   "version": "1.0.3",
    "icon": "https://raw.githubusercontent.com/bloxent/proxy/main/art/icon.png",
    "source": "https://github.com/bloxent/proxy",
-   "time": 1798179097
+   "time": 1798537211
   },
   {
    "author": "Zrzur",
