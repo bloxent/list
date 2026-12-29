@@ -4,7 +4,7 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "Claude Code or another AI program works on your servers, with your rights, a level you choose and a list of every step.",
-   "file": "https://github.com/byteprinthq/aiaccess/releases/download/v1.0.0/aiaccess-1.0.0.byp",
+   "file": "https://github.com/byteprinthq/aiaccess/releases/download/v1.0.1/aiaccess-1.0.1.byp",
    "id": "aiaccess",
    "keywords": [
     "mcp",
@@ -15,13 +15,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "AI access",
-   "notes": "- An AI program such as Claude Code works on your servers through MCP: it signs in through your browser, or with a key you make\n- You choose the servers, how far it may go, how long, and which kinds of steps are off\n- What is not known to be harmless waits for your press in the panel; two switches for each connection lift that, the second one only for what could open a shell\n- Every step stands in a list, live, and most can be taken back\n- Passwords, tokens and addresses are covered before the program sees them\n- Tools for Logs, Market, Versions, Worlds, Players, Config and Backups Plus when they are installed\n- For administrators: servers, users, nodes and games of the panel, behind a switch of its own",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours\n- To an AI the server says that its name is `bloxent-ai-access`. Nothing has to be connected again",
    "panel": "^2.0",
-   "sha256": "dcd21d2d9faa2b1ea10988c90b92dda13ed4290763090ab175927fbc37eb4e21",
-   "version": "1.0.0",
+   "sha256": "3e2338889c887756568a1a2103b056240cd250d781edd08d34d754bacd6eaf70",
+   "version": "1.0.1",
    "icon": "https://raw.githubusercontent.com/bloxent/aiaccess/main/art/icon.png",
    "source": "https://github.com/byteprinthq/aiaccess",
-   "time": 1798423421
+   "time": 1798525512
   },
   {
    "author": "Zrzur",
