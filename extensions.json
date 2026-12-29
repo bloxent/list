@@ -100,17 +100,17 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "Encrypted backups that only save what changed, with single files to bring back, a plan and regular checks.",
-   "file": "https://github.com/bloxent/backups-plus/releases/download/v1.1.0/backups-plus-1.1.0.byp",
+   "file": "https://github.com/bloxent/backups-plus/releases/download/v1.1.1/backups-plus-1.1.1.blx",
    "id": "backups-plus",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Backups",
-   "notes": "- Two new kinds of storage: **Google Drive** and **OneDrive**, personal or of an organisation. You sign in with a client of your own; the dialog shows the address to type in there and the steps\n- With Google and with a personal OneDrive the sign-in sees only what these backups put there. Tokens lie encrypted in the panel, are renewed by themselves and never reach the browser\n- A sign-in that was withdrawn, a full drive, too many questions and a folder that is gone each have a sentence of their own. Nothing is asked again and again after the sign-in is over\n- Not tried with real accounts yet, only with stand-ins for Google and Microsoft made after their documentation. The README says what that means for you\n- For these two the program on the node has to be 1.5.0 (page Node, with Backups ticked). An older one says so, and every other storage goes on as before",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "092da39d87ecc5d4e7f47e3746e7404073e38e48d3a797c2bf18bd39bf47e02b",
-   "version": "1.1.0",
+   "sha256": "2f84632c618dcfbe55510afd3a7ef699e3294c79daa0d329c4b77b826023064d",
+   "version": "1.1.1",
    "icon": "https://raw.githubusercontent.com/bloxent/backups-plus/main/art/icon.png",
    "source": "https://github.com/bloxent/backups-plus",
-   "time": 1798421396
+   "time": 1798536327
   },
   {
    "author": "Zrzur",
@@ -771,6 +771,29 @@
    "icon": "https://raw.githubusercontent.com/bloxent/proxy/main/art/icon.png",
    "source": "https://github.com/bloxent/proxy",
    "time": 1798179097
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-29",
+   "description": "Customers of yours sell servers to customers of their own, inside a share you give them, under a name, a logo, colours and an address of their own.",
+   "file": "https://github.com/bloxent/reseller/releases/download/v1.0.0/reseller-1.0.0.blx",
+   "id": "reseller",
+   "keywords": [
+    "servers",
+    "customers",
+    "white label",
+    "brand",
+    "domain"
+   ],
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Reseller",
+   "notes": "- First version.",
+   "panel": "^2.0",
+   "sha256": "697620c7ad892c2791a6511b3c8afae5d3c83eafeae97c9bd68f0d823d181770",
+   "version": "1.0.0",
+   "icon": "https://raw.githubusercontent.com/bloxent/reseller/main/art/icon.png",
+   "source": "https://github.com/bloxent/reseller",
+   "time": 1798536532
   },
   {
    "author": "Zrzur",
