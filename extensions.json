@@ -692,17 +692,17 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "Everything a Palworld server needs in one place: every setting as a form, players and bans, worlds with a way back, a watch on memory, planned restarts, weekend events and updates.",
-   "file": "https://github.com/bloxent/palworld/releases/download/v1.1.1/palworld-1.1.1.blx",
+   "file": "https://github.com/bloxent/palworld/releases/download/v1.1.2/palworld-1.1.2.blx",
    "id": "palworld",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Palworld",
-   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
+   "notes": "- Reading a large .zip takes next to no memory of the panel any more. On a panel with many extensions the background work could break off over one, and went on only minutes later",
    "panel": "^2.0",
-   "sha256": "6e1cbcb8170fa842cdd9518463d57f8810bbfe256923339d1691e15f4ac82de1",
-   "version": "1.1.1",
+   "sha256": "5f68f5f90e99a90028e54f1c95f98fac83f98e4d0d3d797975939edd0730a89b",
+   "version": "1.1.2",
    "icon": "https://raw.githubusercontent.com/bloxent/palworld/main/art/icon.png",
    "source": "https://github.com/bloxent/palworld",
-   "time": 1798496116
+   "time": 1798544506
   },
   {
    "author": "Zrzur",
