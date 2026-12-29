@@ -653,17 +653,17 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "A small program beside Wings that searches, fetches and backs up files for other extensions.",
-   "file": "https://github.com/bloxent/node/releases/download/v1.5.0/node-1.5.0.byp",
+   "file": "https://github.com/bloxent/node/releases/download/v1.5.1/node-1.5.1.blx",
    "id": "node",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Node",
-   "notes": "Update the program on the machines with the command on the page Node, with *Backups* ticked, to use these; everything else goes on with the one that is there.\n\n- Backups to Google Drive and OneDrive. restic reaches them through [rclone](https://rclone.org), which the installer now fetches together with restic, in a fixed version with its sum. It runs in the same box, and only through the program, which checks every address\n- The sign-in goes to it in the environment, never in a file or a command line, and is taken out of everything that is said or written down\n- A sign-in that is over, a full drive, too many questions, a missing right and an API that is off have codes of their own and end the work at once, instead of being tried for a quarter of an hour\n- `backup_clouds` tells whether a node can do it\n- Google Drive and OneDrive were not tried with real accounts yet, only with stand-ins made after the documentation of Google and Microsoft",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "7541a349e0e68d760a8e57cfdd13eb7eaa0b348fbc3b48fba5b81c713f593713",
-   "version": "1.5.0",
+   "sha256": "7e085208ac39e844391cfc550c0729fdcefd192156458d475b87e012fb090169",
+   "version": "1.5.1",
    "icon": "https://raw.githubusercontent.com/bloxent/node/main/art/icon.png",
    "source": "https://github.com/bloxent/node",
-   "time": 1798421240
+   "time": 1798539988
   },
   {
    "author": "Zrzur",
