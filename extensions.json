@@ -1051,7 +1051,7 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "Players join at survival.example.com instead of an address with a port. People choose the name, the DNS records look after themselves.",
-   "file": "https://github.com/bloxent/subdomains/releases/download/v1.0.3/subdomains-1.0.3.blx",
+   "file": "https://github.com/bloxent/subdomains/releases/download/v1.0.4/subdomains-1.0.4.blx",
    "id": "subdomains",
    "keywords": [
     "dns",
@@ -1061,13 +1061,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Subdomains",
-   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours\n- The short record that a test of a key makes and takes away again begins with `bloxent-test`",
+   "notes": "- A domain whose key is missing in the database, such as after a copy was brought back, says that its key is not known instead of leaving a failure in the log",
    "panel": "^2.0",
-   "sha256": "b33894aa9b32409197f8e552073ddca6da96b9270edd0d05e6bc2ce2314b1c7c",
-   "version": "1.0.3",
+   "sha256": "81808ac9c069791510a6b3cd5a068c3e6df7b63140cfcbc85a4fe2ddd6759ed5",
+   "version": "1.0.4",
    "icon": "https://raw.githubusercontent.com/bloxent/subdomains/main/art/icon.png",
    "source": "https://github.com/bloxent/subdomains",
-   "time": 1798498020
+   "time": 1798543254
   },
   {
    "author": "Zrzur",
