@@ -84,17 +84,17 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "When this happens, do that: rules for a server, put together by choosing.",
-   "file": "https://github.com/byteprinthq/automation/releases/download/v1.2.0/automation-1.2.0.byp",
+   "file": "https://github.com/byteprinthq/automation/releases/download/v1.2.1/automation-1.2.1.byp",
    "id": "automation",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Automation",
-   "notes": "- For the owner of the panel, a page \"Automation\" in the admin area:\n  - Ready rules of your own, for all servers or for some eggs and nodes. People take them with one press, new servers can get them by themselves, and you see who uses them. A changed ready rule is only an offer\n  - Servers nobody uses are warned and stopped, judged by processor and network, with \"Keep it on\" for the people of the server and the hours and memory saved. \"Only watch\" shows first what it would save\n- A rule can start when the game has an update: games from Steam, and Minecraft with the extension Versions. Once for each version, to tell you or to do something\n- A rule can start when a server seems unused, also for games that do not say how many play\n- New steps: write, copy, move and rename files, and update the software of a Minecraft server\n- The web step takes any body, headers of your own, PUT, PATCH and DELETE\n- New conditions: a file and its size, the number of backups, what the step before came to\n- Up to 50 steps instead of 15, and steps that can safely be done twice can be tried again when they fail\n- Steps are put in order by dragging, with the arrow keys or on a phone, also into \"If\" and out of it\n- Pause a rule until a date, and copy a rule to your other servers in one press\n- If you chose under \"What rules may do\" what is allowed, or limit actions with Plans: the new actions for files and for updates are not ticked there, tick them if people may use them\n- Back on 1.1, rules that need this version are kept and switched off",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours\n- A file with your rules says `bloxent-automation` in it now. Files from before are read as well\n- Rules stay out of the folders of the extensions for Counter-Strike 2, Don't Starve, Garry's Mod, 7 Days to Die, Valheim and Hytale, also while those are not installed",
    "panel": "^2.0",
-   "sha256": "c3393cfd3a2687c25a199e35e909b29a6a983d301dcbe944f6e7c4d58353b66d",
-   "version": "1.2.0",
+   "sha256": "00554816189b604ebc133af50c401a099cf0b8dc07b275bf4591e902f31f9667",
+   "version": "1.2.1",
    "icon": "https://raw.githubusercontent.com/bloxent/automation/main/art/icon.png",
    "source": "https://github.com/byteprinthq/automation",
-   "time": 1798372098
+   "time": 1798535709
   },
   {
    "author": "Zrzur",
@@ -271,17 +271,17 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "Use the same server for another game, and come back to the one before.",
-   "file": "https://github.com/byteprinthq/eggs/releases/download/v1.1.3/eggs-1.1.3.byp",
+   "file": "https://github.com/byteprinthq/eggs/releases/download/v1.1.4/eggs-1.1.4.byp",
    "id": "eggs",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Switch Game",
-   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours\n- A change of game leaves the folders of the extensions for Counter-Strike 2, Don't Starve, Garry's Mod, 7 Days to Die and Valheim where they are, also while those are not installed",
+   "notes": "- A change of game leaves the folder of the new extension for Hytale where it is",
    "panel": "^2.0",
-   "sha256": "b80ba05f1e9241fbce91b88972039f8e26c7d4749f155138ec253f9d6361ca39",
-   "version": "1.1.3",
+   "sha256": "488232c58952e69ebb845ace06dad8883ff801579cdd150935b1c03414bfbfa1",
+   "version": "1.1.4",
    "icon": "https://raw.githubusercontent.com/bloxent/eggs/main/art/icon.png",
    "source": "https://github.com/byteprinthq/eggs",
-   "time": 1798494972
+   "time": 1798535814
   },
   {
    "author": "Zrzur",
@@ -415,7 +415,7 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "Move a server here from another host: from another panel, SFTP, FTP, an archive or git, with a check at the end.",
-   "file": "https://github.com/byteprinthq/importer/releases/download/v1.0.4/importer-1.0.4.byp",
+   "file": "https://github.com/byteprinthq/importer/releases/download/v1.0.5/importer-1.0.5.byp",
    "id": "importer",
    "keywords": [
     "import",
@@ -426,13 +426,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Importer",
-   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours\n- The folders of Counter-Strike 2, Don't Starve Together, Garry's Mod, 7 Days to Die and Valheim are left alone, like those of our other extensions",
+   "notes": "- The folder of the new extension for Hytale is left alone",
    "panel": "^2.0",
-   "sha256": "154e2e732d1e5092e626dbda96674018a59fcd6f14c5ace94dfc15269c81309d",
-   "version": "1.0.4",
+   "sha256": "2f3a754902d1d6f1f7763e6a72e5daab1893aa82ec70c81d2552d36056dc9902",
+   "version": "1.0.5",
    "icon": "https://raw.githubusercontent.com/bloxent/importer/main/art/icon.png",
    "source": "https://github.com/byteprinthq/importer",
-   "time": 1798497526
+   "time": 1798535875
   },
   {
    "author": "Zrzur",
@@ -1212,11 +1212,11 @@
  ],
  "format": 1,
  "byteprint": {
-  "version": "0.7.0",
-  "file": "https://github.com/byteprinthq/byteprint/releases/download/v0.7.0/bloxent-0.7.0.pteroext",
-  "sha256": "1055fb2c847b96ec769b771fc26373d868083ffb355c688f3132b902f25331e6",
-  "date": "2026-12-28",
-  "notes": "- **Byteprint is called Bloxent now, and `byp` is `blx`.** Only the name changes. Your panel, settings, extensions, rights, backups and restore points stay where they are\n- After `byp self-update` the program is `blx`, and `byp` goes on working as another name of it. So do `BYP_HOME` and the other variables, and packages that end in `.byp`\n- New packages end in `.blx`. The page of the panel takes `.blx`, `.byp`, `.pteroext` and `.zip`\n- An extension that was installed from `github.com/byteprinthq` gets its updates from `github.com/bloxent`, without a question. No other name on GitHub is treated like that\n- Fixed: an extension installed straight from its GitHub address was not updated when the list offers it from that very project; `update` said that it came from another place\n- The page of the panel is `bloxent` wherever you type or read a name: `blx remove bloxent`, `undo`, `update`, `install`, `show`, `on`, `off`, `query`. `byteprint`\n  goes on working, and `--json` still answers with it, because the panel knows the page by it\n- `blx install bloxent` and `blx update bloxent` bring the page that belongs to this `blx`, and nothing else\n- For builders: the library is `$bloxent` in views, scripts and all guides, and its classes are also there as `Bloxent\\Runtime\\...`. `$byteprint`, `$blueprint` and\n  `Byteprint\\Runtime\\...` are the same things and stay\n- New projects are made in `.bloxent`, and `blx init --ci` writes `.github/workflows/bloxent.yml`. A project that has the older ones keeps them\n- What keeps its old name inside, and why, is in [docs/old-names.md](docs/old-names.md)\n- At the bottom of every page of the panel stands \"Bloxent by Zrzur\", once, with every look"
+  "version": "0.7.1",
+  "file": "https://github.com/byteprinthq/byteprint/releases/download/v0.7.1/bloxent-0.7.1.pteroext",
+  "sha256": "3b59c6a77abc2952698775d985b23b55e4874b00999ffc8270615989195f01c7",
+  "date": "2026-12-29",
+  "notes": "- **An update of many extensions is one step.** `blx update` keeps what is there once, puts the new versions in a few at a time and looks at the panel after\n  each few. One `blx undo` brings every version back, with what was on and what was off. Before, each extension had a point of its own and only the last one went back\n- A new version that does not work goes back to the one before and is named with its reason. The others stay updated\n- The page Bloxent comes in the same step, and goes back with it\n- `blx install a b c` and several files in one line do the same: everything is checked first, then it goes in as one step\n- Cut off half way, `blx update` run again takes back what it had begun and starts anew. `blx undo --cut-off` works as before\n- On the page, **Update all** and the updates at night are one step too, and **History** has one press that takes the last step back\n- Fixed: a visitor could get an error page in the moment in which the page Bloxent itself was replaced"
  },
  "kits": [
   {
