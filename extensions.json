@@ -43,7 +43,7 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "For bots, websites and programs: code from Git, settings, packages, start file, and why it stopped.",
-   "file": "https://github.com/bloxent/apps/releases/download/v1.0.3/apps-1.0.3.byp",
+   "file": "https://github.com/bloxent/apps/releases/download/v1.0.4/apps-1.0.4.blx",
    "id": "apps",
    "keywords": [
     "node",
@@ -56,13 +56,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Apps",
-   "notes": "- Nothing from a repository goes into the folder .factorio of the extension Factorio\n- Nor into the folder .files-uploads, where Files keeps uploads that are not finished; it stays out of packages too\n- The words of its pages come with them instead of from the panel, so a page no longer waits for the panel a second time\n- With no app set up, Apps no longer does anything in the background at night\n- The look after the apps happens in the queue: a node or a repository that does not answer no longer holds up the schedules of the panel\n- The dialogs no longer make the whole panel slow to update",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours\n- Nothing from a repository goes into the folders of the extensions for Counter-Strike 2, Don't Starve, Garry's Mod, 7 Days to Die, Valheim and Hytale",
    "panel": "^2.0",
-   "sha256": "b0d3d6da55b64f4cdf3df7113ed02aa8fd923f108da26dd84e8ef21cddb8e158",
-   "version": "1.0.3",
+   "sha256": "9520cfcf0693a44ea00fde0bc51edf94b86a16e4e0672e876a0d90fdad17a865",
+   "version": "1.0.4",
    "icon": "https://raw.githubusercontent.com/bloxent/apps/main/art/icon.png",
    "source": "https://github.com/bloxent/apps",
-   "time": 1798282289
+   "time": 1798536735
   },
   {
    "author": "Zrzur",
