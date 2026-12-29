@@ -792,17 +792,17 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "The control desk of a Rust server: wipes, updates, people, plugins, figures and settings.",
-   "file": "https://github.com/bloxent/rusttools/releases/download/v1.1.1/rusttools-1.1.1.byp",
+   "file": "https://github.com/bloxent/rusttools/releases/download/v1.1.2/rusttools-1.1.2.blx",
    "id": "rusttools",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Tools for Rust",
-   "notes": "- After a wipe, a way back or a restart, the page shows seed and size of the new map at once, not up to five minutes later\n- A fault in our own code during a wipe is always written to the log of the panel, also when trying again got over it\n- The daily update of plugins no longer forgets now and then what it did, or which new version was bad, when the look of every minute writes at the same moment\n- When Steam's version service, uMod or Carbon does not answer, the panel no longer shows the extension as failed",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "44c25eb7721c403522c1069e91c99369304dab6acd7714c7841b9ac1a0df6a07",
-   "version": "1.1.1",
+   "sha256": "90291eb5cdb857b04d048a8dec9f38c9c29d0db5c189c238941a2c0e2d1a4f88",
+   "version": "1.1.2",
    "icon": "https://raw.githubusercontent.com/bloxent/rusttools/main/art/icon.png",
    "source": "https://github.com/bloxent/rusttools",
-   "time": 1798288895
+   "time": 1798523262
   },
   {
    "author": "Zrzur",
