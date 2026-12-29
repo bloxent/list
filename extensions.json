@@ -737,17 +737,17 @@
    "author": "Zrzur",
    "date": "2026-12-29",
    "description": "Minecraft player manager: who is on, kick, ban, teleport, inventory viewer, health and statistics. 19 more games.",
-   "file": "https://github.com/bloxent/players/releases/download/v1.4.0/players-1.4.0.byp",
+   "file": "https://github.com/bloxent/players/releases/download/v1.4.1/players-1.4.1.blx",
    "id": "players",
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Players",
-   "notes": "- Things look as in the game: the same pictures, blocks at the same angle, numbers, wear and the shimmer of enchantments, also for potions, banners, shields, heads, dyed and trimmed armour\n- Hearts, food, armour points, experience, effects and the frames of advancements are the game's own too\n- Choose a thing to give by its picture, out of all things of the server's version\n- The pictures come from Mojang, once for each version, and only for servers that have accepted its EULA. New setting for the owner: \"Pictures of the game\". Off, or without Mojang: the drawn signs as before\n- What is known about a thing stands beside the inventory and no longer covers its neighbours\n- The box of a thing says its number once\n- No ring around a whole box that has just opened\n- Room at the end of the page, so that a button in the corner of the window covers nothing",
+   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
    "panel": "^2.0",
-   "sha256": "5ad0be3c82c81f6020b73ea5c64e94a93f089b02fb13fb6469330cab433013b1",
-   "version": "1.4.0",
+   "sha256": "1c3f3f459c88b1bf76410e003f97443f5609530f35f143ec0b01b8e0cba8f542",
+   "version": "1.4.1",
    "icon": "https://raw.githubusercontent.com/bloxent/players/main/art/icon.png",
    "source": "https://github.com/bloxent/players",
-   "time": 1798466286
+   "time": 1798534065
   },
   {
    "author": "Zrzur",
