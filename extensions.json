@@ -934,7 +934,7 @@
    "author": "Zrzur",
    "date": "2026-12-30",
    "description": "People sign in to the panel with an account they already have: Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam or your own OpenID Connect or OAuth 2 provider. Or with a passkey.",
-   "file": "https://github.com/bloxent/signin/releases/download/v1.1.1/signin-1.1.1.blx",
+   "file": "https://github.com/bloxent/signin/releases/download/v1.1.2/signin-1.1.2.blx",
    "id": "signin",
    "keywords": [
     "login",
@@ -949,13 +949,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Sign-in",
-   "notes": "- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are\n- The line \"Bloxent by Zrzur\" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent\n- A fingerprint of its own shows that the extension is ours",
+   "notes": "- Fixed: when a browser called itself something unreadable, a new link or passkey was kept, but the activity log had no entry of it and no letter went out. Now both always happen. Nobody could get into an account of somebody else this way",
    "panel": "^2.0",
-   "sha256": "6347e56c10730b624044f338257d8edfd7d233eb3753456d85eca96bdaeab2ee",
-   "version": "1.1.1",
+   "sha256": "2c9c0fe06d8fc3637602b12e5ab32ae8d285351c72ed5cbc2342825b55f65f0e",
+   "version": "1.1.2",
    "icon": "https://raw.githubusercontent.com/bloxent/signin/main/art/icon.png",
    "source": "https://github.com/bloxent/signin",
-   "time": 1798496450
+   "time": 1798664965
   },
   {
    "author": "Zrzur",
