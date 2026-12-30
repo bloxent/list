@@ -933,8 +933,8 @@
   {
    "author": "Zrzur",
    "date": "2026-12-30",
-   "description": "People sign in to the panel with an account they already have: Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam or your own OpenID Connect or OAuth 2 provider. Or with a passkey.",
-   "file": "https://github.com/bloxent/signin/releases/download/v1.1.2/signin-1.1.2.blx",
+   "description": "People sign in to the panel with an account they already have: Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam, your shop with Paymenter or your own OpenID Connect or OAuth 2 provider. Or with a passkey.",
+   "file": "https://github.com/bloxent/signin/releases/download/v1.2.0/signin-1.2.0.blx",
    "id": "signin",
    "keywords": [
     "login",
@@ -949,13 +949,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Sign-in",
-   "notes": "- Fixed: when a browser called itself something unreadable, a new link or passkey was kept, but the activity log had no entry of it and no letter went out. Now both always happen. Nobody could get into an account of somebody else this way",
+   "notes": "- Paymenter: people sign in to the panel with their account in your shop. Enter the address of the shop and two keys, nothing else\n- Customers find their servers at once: when the shop made their account in the panel, and nobody has ever been in it, one press opens it. No password is asked, because nobody knows one. An account somebody has been in still needs a code and its password before the first link\n- When the shop has not confirmed an e-mail address, the panel sends a code to it first\n- Only for accounts the shop makes from this version on. Whoever has an older one chooses a password with \"Forgot password\" first",
    "panel": "^2.0",
-   "sha256": "2c9c0fe06d8fc3637602b12e5ab32ae8d285351c72ed5cbc2342825b55f65f0e",
-   "version": "1.1.2",
+   "sha256": "61fe24652d38e793c39afbdc2ffb0e32467d6cdb9f8a4f15819a89058e410af3",
+   "version": "1.2.0",
    "icon": "https://raw.githubusercontent.com/bloxent/signin/main/art/icon.png",
    "source": "https://github.com/bloxent/signin",
-   "time": 1798664965
+   "time": 1798666827
   },
   {
    "author": "Zrzur",
