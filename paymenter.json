@@ -431,6 +431,19 @@
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIzNyIgeT0iMTAiIHdpZHRoPSI1NCIgaGVpZ2h0PSI1MCIgcng9IjEzIiBmaWxsPSIjRjJBQjYyIi8+PHJlY3QgeD0iNTQiIHk9IjIzIiB3aWR0aD0iMjAiIGhlaWdodD0iNyIgcng9IjMuNSIgZmlsbD0iI0ZGRjFFMCIvPjxyZWN0IHg9IjciIHk9IjY2IiB3aWR0aD0iNTQiIGhlaWdodD0iNTAiIHJ4PSIxMyIgZmlsbD0iIzhFODdFMCIvPjxyZWN0IHg9IjI0IiB5PSI3OSIgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiNFQUU2RkMiLz48cmVjdCB4PSI2NyIgeT0iNjYiIHdpZHRoPSI1NCIgaGVpZ2h0PSI1MCIgcng9IjEzIiBmaWxsPSIjNTc1MTk5Ii8+PHJlY3QgeD0iODQiIHk9Ijc5IiB3aWR0aD0iMjAiIGhlaWdodD0iNyIgcng9IjMuNSIgZmlsbD0iI0VBRTZGQyIvPjwvc3ZnPg=="
   },
   {
+   "id": "tools",
+   "name": "Tools",
+   "description": "Fifteen Minecraft tools as pages of your shop: they bring visitors, and what somebody makes goes to their server with one press.",
+   "program": "paymenter",
+   "panel": "1.6",
+   "version": "1.0.0",
+   "file": "https://github.com/bloxent/paymenter-tools/releases/download/v1.0.0/paymenter-tools-1.0.0.zip",
+   "sha256": "8f204d1a85fa734ceaaf3d3b2202d7d033b324c9e0af208ee770f196cb3906e5",
+   "author": "Bloxent by Zrzur",
+   "source": "https://github.com/bloxent/paymenter-tools",
+   "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cGF0aCBkPSJNNTggMTNhMTAgMTAgMCAwIDEgMTAgMGwzOCAyMmE2IDYgMCAwIDEgMCAxMEw2OCA2N2ExMCAxMCAwIDAgMS0xMCAwTDIwIDQ1YTYgNiAwIDAgMSAwLTEwWiIgZmlsbD0iIzhGODdFMCIvPjxwYXRoIGQ9Ik0xNCA1MmE0IDQgMCAwIDEgNi0zLjUwMGwzNiAyMWE4IDggMCAwIDEgNCA3djM2YTQgNCAwIDAgMS02IDMuNTAwTDE4IDk1YTggOCAwIDAgMS00LTdaIiBmaWxsPSIjNTc1MTk5Ii8+PHBhdGggZD0iTTExMiA1MmE0IDQgMCAwIDAtNi0zLjUwMGwtMzYgMjFhOCA4IDAgMCAwLTQgN3YzNmE0IDQgMCAwIDAgNiAzLjUwMGwzNi0yMWE4IDggMCAwIDAgNC03WiIgZmlsbD0iIzQwM0I3OCIvPjxwYXRoIGQ9Ik02OSA5OGw1LTE4IDM0LTM0YTggOCAwIDAgMSAxMSAwbDMgM2E4IDggMCAwIDEgMCAxMUw4OCA5NFoiIGZpbGw9IiNGMkFCNjIiLz48cGF0aCBkPSJNNjkgOThsNS0xOCAxNCAxNFoiIGZpbGw9IiNFREVCRkEiLz48L3N2Zz4="
+  },
+  {
    "id": "trials",
    "name": "Trials",
    "description": "Let people try a server before they pay, or give away small ones that are renewed by hand.",
@@ -509,7 +522,8 @@
     "move",
     "visits",
     "identity",
-    "quotes"
+    "quotes",
+    "tools"
    ],
    "panel": [
     "bridge",
