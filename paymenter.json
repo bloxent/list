@@ -353,6 +353,19 @@
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSI4IiB5PSIxOCIgd2lkdGg9IjExMiIgaGVpZ2h0PSI5MiIgcng9IjIwIiBmaWxsPSIjNTc1MTk5Ii8+PHBhdGggZD0iTTIyIDY2SDQwTDUxIDQwTDcwIDkwTDgxIDY2SDEwNiIgc3Ryb2tlPSIjRjJBQjYyIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiLz48L3N2Zz4="
   },
   {
+   "id": "steps",
+   "name": "Steps",
+   "description": "Work you do by hand, step by step: customers follow it like a parcel, give what you need, and say yes to the result.",
+   "program": "paymenter",
+   "panel": "1.6",
+   "version": "1.0.0",
+   "file": "https://github.com/bloxent/paymenter-steps/releases/download/v1.0.0/paymenter-steps-1.0.0.zip",
+   "sha256": "8e636a77e8deaab5060968ee961935737f229c9f0b3959b9aa25cabc3001adfd",
+   "author": "Bloxent by Zrzur",
+   "source": "https://github.com/bloxent/paymenter-steps",
+   "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cGF0aCBkPSJNOSA5N0g0NFY3M0g4MFY0OUgxMTlWMTE1SDlaIiBmaWxsPSIjOEU4N0UwIiBzdHJva2U9IiM4RTg3RTAiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjE2IiB5PSIxMDIiIHdpZHRoPSIyMCIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRUFFNkZDIi8+PHJlY3QgeD0iNTIiIHk9Ijc4IiB3aWR0aD0iMjAiIGhlaWdodD0iNyIgcng9IjMuNSIgZmlsbD0iI0VBRTZGQyIvPjxyZWN0IHg9Ijg5IiB5PSI1NCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiNFQUU2RkMiLz48cmVjdCB4PSI4MyIgeT0iNiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM1IiByeD0iOSIgZmlsbD0iI0YyQUI2MiIvPjxyZWN0IHg9Ijk1IiB5PSI2IiB3aWR0aD0iMTAiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjRkZEOEFFIi8+PC9zdmc+Cg=="
+  },
+  {
    "id": "stock",
    "name": "Stock",
    "description": "A waiting list that keeps the next open place, products that share what a machine has, and rules for who may order how much.",
@@ -426,7 +439,8 @@
     "backups",
     "words",
     "chat",
-    "desk"
+    "desk",
+    "steps"
    ],
    "panel": [
     "bridge",
