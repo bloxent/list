@@ -142,7 +142,7 @@
    "author": "Zrzur",
    "date": "2026-12-31",
    "description": "Your shop with Paymenter and your panel as one: people buy, their server is made, and they are in both with one sign-in.",
-   "file": "https://github.com/bloxent/bridge/releases/download/v1.1.0/bridge-1.1.0.blx",
+   "file": "https://github.com/bloxent/bridge/releases/download/v1.1.1/bridge-1.1.1.blx",
    "id": "bridge",
    "keywords": [
     "paymenter",
@@ -152,13 +152,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Bridge",
-   "notes": "- The shop can show files, databases, backups, schedules, helpers and start values of a server. The panel answers with its own rights, limits and records, as the owner of the server; only questions from a fixed list are possible\n- The name for SFTP is only told to the owner of the server",
+   "notes": "- The shop learns the name of the node a server stands on, so that Books can count what each node earns",
    "panel": "^2.0",
-   "sha256": "d81241956bdb8f6d512bcfce688ec28fc77006aea1ac65bac5171bdc7243a277",
-   "version": "1.1.0",
+   "sha256": "3379584239f24381fc3d6cec9d1668e6417e10f6b05e1120acabd03317073299",
+   "version": "1.1.1",
    "icon": "https://raw.githubusercontent.com/bloxent/bridge/main/art/icon.png",
    "source": "https://github.com/bloxent/bridge",
-   "time": 1798739217
+   "time": 1798741483
   },
   {
    "author": "Zrzur",
