@@ -141,6 +141,28 @@
   {
    "author": "Zrzur",
    "date": "2026-12-31",
+   "description": "Your shop with Paymenter and your panel as one: people buy, their server is made, and they are in both with one sign-in.",
+   "file": "https://github.com/byteprinthq/bridge/releases/download/v1.0.1/bridge-1.0.1.byp",
+   "id": "bridge",
+   "keywords": [
+    "paymenter",
+    "billing",
+    "shop",
+    "sign-in"
+   ],
+   "license": "PolyForm-Perimeter-1.0.0",
+   "name": "Bridge",
+   "notes": "- The release has the file for `blx` too, and its page says how to install Bridge with it",
+   "panel": "^2.0",
+   "sha256": "bacb768e941faea4c5b892cf28b5d0c80cf38d1a0872700c02d7463b8e1ec9ed",
+   "version": "1.0.1",
+   "icon": "https://raw.githubusercontent.com/bloxent/bridge/main/art/icon.png",
+   "source": "https://github.com/byteprinthq/bridge",
+   "time": 1798723213
+  },
+  {
+   "author": "Zrzur",
+   "date": "2026-12-31",
    "description": "Resources, permissions, people and builds of a FiveM or RedM server, without editing files by hand.",
    "file": "https://github.com/byteprinthq/cfxtools/releases/download/v1.0.4/cfxtools-1.0.4.byp",
    "id": "cfxtools",
