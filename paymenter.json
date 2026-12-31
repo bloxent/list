@@ -54,6 +54,19 @@
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxMiIgeT0iMTIiIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgcng9IjE0IiBmaWxsPSIjRjJBQjYyIi8+PHJlY3QgeD0iMjYiIHk9IjI3IiB3aWR0aD0iMjAiIGhlaWdodD0iNyIgcng9IjMuNSIgZmlsbD0iI0ZGRDhBRSIvPjxyZWN0IHg9IjEyIiB5PSI2OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTQiIGZpbGw9IiM4RTg3RTAiLz48cmVjdCB4PSI2OCIgeT0iNjgiIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgcng9IjE0IiBmaWxsPSIjNTc1MTk5Ii8+PHJlY3QgeD0iMjYiIHk9IjgzIiB3aWR0aD0iMjAiIGhlaWdodD0iNyIgcng9IjMuNSIgZmlsbD0iI0VBRTZGQyIvPjxwYXRoIGQ9Ik05MiAxNFY0Nk03NyAzNEw5MiA0OUwxMDcgMzQiIHN0cm9rZT0iI0VBRTZGQyIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIi8+PC9zdmc+"
   },
   {
+   "id": "books",
+   "name": "Books",
+   "description": "What your hosting costs and what is left: costs with their bills, profit for each product and each node, files for the tax adviser, DATEV and Lexware Office.",
+   "program": "paymenter",
+   "panel": "1.6",
+   "version": "1.0.0",
+   "file": "https://github.com/bloxent/paymenter-books/releases/download/v1.0.0/paymenter-books-1.0.0.zip",
+   "sha256": "6ce20bc8e8298bf8f4b0b8d3edbce4d557cb4492d95f02fc19a34edbc6e45525",
+   "author": "Bloxent by Zrzur",
+   "source": "https://github.com/bloxent/paymenter-books",
+   "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxNiIgeT0iMTIiIHdpZHRoPSI5NiIgaGVpZ2h0PSIxMDQiIHJ4PSIxNCIgZmlsbD0iIzU3NTE5OSIvPjxwYXRoIGQ9Ik0xNiAyNmExNCAxNCAwIDAgMSAxNC0xNGg4djEwNGgtOGExNCAxNCAwIDAgMS0xNC0xNHoiIGZpbGw9IiM4RTg3RTAiLz48cmVjdCB4PSI1MCIgeT0iNzAiIHdpZHRoPSIxMiIgaGVpZ2h0PSIyOCIgcng9IjQiIGZpbGw9IiNFQUU2RkMiLz48cmVjdCB4PSI2OSIgeT0iNTIiIHdpZHRoPSIxMiIgaGVpZ2h0PSI0NiIgcng9IjQiIGZpbGw9IiNFQUU2RkMiLz48cmVjdCB4PSI4OCIgeT0iMzAiIHdpZHRoPSIxMiIgaGVpZ2h0PSI2OCIgcng9IjQiIGZpbGw9IiNGMkFCNjIiLz48L3N2Zz4="
+  },
+  {
    "id": "bridge",
    "name": "Bridge",
    "description": "Your shop and your Pterodactyl panel as one: buying makes the server, one sign-in for both, and customers run their server from the shop.",
@@ -469,7 +482,8 @@
     "invoices",
     "rules",
     "bank",
-    "regions"
+    "regions",
+    "books"
    ],
    "panel": []
   }
