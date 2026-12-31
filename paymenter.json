@@ -301,6 +301,19 @@
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48bWFzayBpZD0icCI+PHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSIyNyIgeT0iMTYiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTIwIiByeD0iMjAiIGZpbGw9IiMwMDAiLz48L21hc2s+PGcgbWFzaz0idXJsKCNwKSI+PHJlY3QgeD0iMTQiIHk9IjgiIHdpZHRoPSI3NiIgaGVpZ2h0PSI5NiIgcng9IjE1IiBmaWxsPSIjNTc1MTk5Ii8+PC9nPjxyZWN0IHg9IjM0IiB5PSIyMyIgd2lkdGg9IjgwIiBoZWlnaHQ9Ijk2IiByeD0iMTUiIGZpbGw9IiM4RTg3RTAiLz48cGF0aCBkPSJNODYgMjNIMTAyVjUzTDk0IDQ2TDg2IDUzWiIgZmlsbD0iI0YyQUI2MiIvPjxyZWN0IHg9IjQ4IiB5PSI2MyIgd2lkdGg9IjUwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjRUFFNkZDIi8+PHJlY3QgeD0iNDgiIHk9Ijc5IiB3aWR0aD0iNTAiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiNFQUU2RkMiLz48cmVjdCB4PSI0OCIgeT0iOTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI0VBRTZGQyIvPjwvc3ZnPg=="
   },
   {
+   "id": "pay",
+   "name": "Pay",
+   "description": "Twenty-two payment providers in one extension, from Revolut and GoCardless to Razorpay, Mercado Pago and Midtrans. Every key is tried before the first customer sees it.",
+   "program": "paymenter",
+   "panel": "1.6",
+   "version": "1.0.0",
+   "file": "https://github.com/bloxent/paymenter-pay/releases/download/v1.0.0/paymenter-pay-1.0.0.zip",
+   "sha256": "aa9107207b47cb20185bf111c558568a76f5c6e37489d43c07a9d2abc5e0b286",
+   "author": "Bloxent by Zrzur",
+   "source": "https://github.com/bloxent/paymenter-pay",
+   "icon": "ri-bank-card-line"
+  },
+  {
    "id": "prices",
    "name": "Prices",
    "description": "What each way of paying costs, passed on or given back, and many prices changed at once with one press to undo it.",
