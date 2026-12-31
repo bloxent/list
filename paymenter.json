@@ -418,6 +418,19 @@
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSI1MyIgeT0iNiIgd2lkdGg9IjIyIiBoZWlnaHQ9IjE2IiByeD0iNiIgZmlsbD0iIzU3NTE5OSIvPjxnIHRyYW5zZm9ybT0icm90YXRlKDQ1IDY0IDcwKSI+PHJlY3QgeD0iNTciIHk9IjgiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxOCIgcng9IjYiIGZpbGw9IiM1NzUxOTkiLz48L2c+PGNpcmNsZSBjeD0iNjQiIGN5PSI3MCIgcj0iNDgiIGZpbGw9IiM4RTg3RTAiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjcwIiByPSIzNCIgZmlsbD0iI0VBRTZGQyIvPjxwYXRoIGQ9Ik02NCA3MFY0MmEyOCAyOCAwIDAgMSAyNC4yNTAgNDJaIiBmaWxsPSIjRjJBQjYyIi8+PGNpcmNsZSBjeD0iNjQiIGN5PSI3MCIgcj0iNiIgZmlsbD0iIzU3NTE5OSIvPjwvc3ZnPg=="
   },
   {
+   "id": "visits",
+   "name": "Visits",
+   "description": "Who comes to your shop, from where, and what they buy. Counts without cookies, and asks visitors before Google, Meta and others are loaded.",
+   "program": "paymenter",
+   "panel": "1.6",
+   "version": "1.0.0",
+   "file": "https://github.com/bloxent/paymenter-visits/releases/download/v1.0.0/paymenter-visits-1.0.0.zip",
+   "sha256": "259753a939727fc5a9a41516abe1ffc35e9ecc8f0515db09a1777be72c1dcf10",
+   "author": "Bloxent by Zrzur",
+   "source": "https://github.com/bloxent/paymenter-visits",
+   "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cGF0aCBkPSJNMzQgMTZjMTMgMCAyMCAxMyAyMCAyOCAwIDktMyAxNS00IDIxSDIyYy0yLTctNi0xMy02LTIzIDAtMTUgNi0yNiAxOC0yNloiIGZpbGw9IiM4RTg3RTAiLz48cGF0aCBkPSJNMjIgNzJoMjdjMCAxMi00IDIwLTEzIDIwcy0xNC04LTE0LTIwWiIgZmlsbD0iIzU3NTE5OSIvPjxwYXRoIGQ9Ik05NCAzNmMxMiAwIDE4IDExIDE4IDI2IDAgMTAtNCAxNi02IDIzSDc4Yy0xLTYtNC0xMi00LTIxIDAtMTUgNy0yOCAyMC0yOFoiIGZpbGw9IiNGMkFCNjIiLz48cGF0aCBkPSJNNzkgOTJoMjdjMCAxMi01IDIwLTE0IDIwcy0xMy04LTEzLTIwWiIgZmlsbD0iI0M5N0YzQiIvPjwvc3ZnPg=="
+  },
+  {
    "id": "words",
    "name": "Words",
    "description": "Every word of your shop in your own way, in every language. Fills what Paymenter leaves in English, and brings Russian.",
@@ -467,7 +480,8 @@
     "chat",
     "desk",
     "steps",
-    "move"
+    "move",
+    "visits"
    ],
    "panel": [
     "bridge",
