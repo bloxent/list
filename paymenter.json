@@ -249,6 +249,19 @@
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxMiIgeT0iMTIiIHdpZHRoPSIxMDQiIGhlaWdodD0iMzAiIHJ4PSIxMCIgZmlsbD0iIzhFODdFMCIvPjxyZWN0IHg9IjEyIiB5PSI0OSIgd2lkdGg9IjEwNCIgaGVpZ2h0PSIzMCIgcng9IjEwIiBmaWxsPSIjNTc1MTk5Ii8+PHJlY3QgeD0iMTIiIHk9Ijg2IiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjMwIiByeD0iMTAiIGZpbGw9IiM4RTg3RTAiLz48Y2lyY2xlIGN4PSIyOCIgY3k9IjI3IiByPSI1LjUiIGZpbGw9IiNGMkFCNjIiLz48Y2lyY2xlIGN4PSIyOCIgY3k9IjY0IiByPSI1LjUiIGZpbGw9IiNGMkFCNjIiLz48Y2lyY2xlIGN4PSIyOCIgY3k9IjEwMSIgcj0iNS41IiBmaWxsPSIjRjJBQjYyIi8+PHJlY3QgeD0iNjYiIHk9IjIzLjUiIHdpZHRoPSIzNiIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRUFFNkZDIi8+PHJlY3QgeD0iNjYiIHk9IjYwLjUiIHdpZHRoPSIzNiIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRUFFNkZDIi8+PHJlY3QgeD0iNjYiIHk9Ijk3LjUiIHdpZHRoPSIzNiIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRUFFNkZDIi8+PC9zdmc+"
   },
   {
+   "id": "move",
+   "name": "Move",
+   "description": "Move into Paymenter from WHMCS, Blesta, FOSSBilling or another Paymenter: with a trial before, and one press to take it back.",
+   "program": "paymenter",
+   "panel": "1.6",
+   "version": "1.0.0",
+   "file": "https://github.com/bloxent/paymenter-move/releases/download/v1.0.0/paymenter-move-1.0.0.zip",
+   "sha256": "ef88f440a49e793bfa43a232207e2461acfc1d59fefd2410e4bb1e1b99e927ff",
+   "author": "Bloxent by Zrzur",
+   "source": "https://github.com/bloxent/paymenter-move",
+   "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSI4IiB5PSIyNiIgd2lkdGg9IjcwIiBoZWlnaHQ9IjY2IiByeD0iMTAiIGZpbGw9IiM4RTg3RTAiLz48cGF0aCBkPSJNNzggNDZoMjBhMTAgMTAgMCAwIDEgOCA0bDEyIDE2YTEwIDEwIDAgMCAxIDIgNnYyMEg3OFoiIGZpbGw9IiM1NzUxOTkiLz48cGF0aCBkPSJNODggNTZoOWE0IDQgMCAwIDEgMyAybDcgMTBIODhaIiBmaWxsPSIjRjJBQjYyIi8+PHJlY3QgeD0iMjIiIHk9IjQ2IiB3aWR0aD0iNDIiIGhlaWdodD0iMjgiIHJ4PSI2IiBmaWxsPSIjRjJBQjYyIi8+PHJlY3QgeD0iMzgiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMTMiIGZpbGw9IiNDOTdGM0IiLz48Y2lyY2xlIGN4PSIzNCIgY3k9Ijk0IiByPSIxNCIgZmlsbD0iIzJCMjg1MCIvPjxjaXJjbGUgY3g9IjM0IiBjeT0iOTQiIHI9IjUiIGZpbGw9IiNDOUM1RjIiLz48Y2lyY2xlIGN4PSI5OCIgY3k9Ijk0IiByPSIxNCIgZmlsbD0iIzJCMjg1MCIvPjxjaXJjbGUgY3g9Ijk4IiBjeT0iOTQiIHI9IjUiIGZpbGw9IiNDOUM1RjIiLz48L3N2Zz4="
+  },
+  {
    "id": "offers",
    "name": "Offers",
    "description": "Sales that apply by themselves, coupons by link, prices for groups, suggestions in the cart and planned prices.",
@@ -453,7 +466,8 @@
     "words",
     "chat",
     "desk",
-    "steps"
+    "steps",
+    "move"
    ],
    "panel": [
     "bridge",
