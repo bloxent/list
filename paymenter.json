@@ -314,6 +314,19 @@
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxMCIgeT0iOTIiIHdpZHRoPSI2MiIgaGVpZ2h0PSIyNCIgcng9IjEyIiBmaWxsPSIjNTc1MTk5Ii8+PHJlY3QgeD0iMTAiIHk9IjY2IiB3aWR0aD0iNjIiIGhlaWdodD0iMjQiIHJ4PSIxMiIgZmlsbD0iIzhFODdFMCIvPjxyZWN0IHg9IjEwIiB5PSI0MCIgd2lkdGg9IjYyIiBoZWlnaHQ9IjI0IiByeD0iMTIiIGZpbGw9IiM1NzUxOTkiLz48cmVjdCB4PSIxMCIgeT0iMTQiIHdpZHRoPSI2MiIgaGVpZ2h0PSIyNCIgcng9IjEyIiBmaWxsPSIjRjJBQjYyIi8+PHJlY3QgeD0iMjgiIHk9IjIyLjUiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRkZEOEFFIi8+PHBhdGggZD0iTTg4IDUyVjIwTTc2IDMxTDg4IDE4TDEwMCAzMSIgc3Ryb2tlPSIjRjJBQjYyIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiLz48cGF0aCBkPSJNMTA0IDc2VjEwOE05MiA5N0wxMDQgMTEwTDExNiA5NyIgc3Ryb2tlPSIjRUFFNkZDIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiLz48L3N2Zz4="
   },
   {
+   "id": "quotes",
+   "name": "Quotes",
+   "description": "Quotes that become an order with one yes, contracts with a term, servers paid by the hour, and services that go to another person.",
+   "program": "paymenter",
+   "panel": "1.6",
+   "version": "1.0.0",
+   "file": "https://github.com/bloxent/paymenter-quotes/releases/download/v1.0.0/paymenter-quotes-1.0.0.zip",
+   "sha256": "7016e04a9fb67f09b3228e03c666cef53f451b6a2e4c6cbd249253ff2f73d54c",
+   "author": "Bloxent by Zrzur",
+   "source": "https://github.com/bloxent/paymenter-quotes",
+   "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cGF0aCBkPSJNMjQgMjJhMTAgMTAgMCAwIDEgMTAtMTBoNDJsMjggMjh2NjZhMTAgMTAgMCAwIDEtMTAgMTBIMzRhMTAgMTAgMCAwIDEtMTAtMTBaIiBmaWxsPSIjNTc1MTk5Ii8+PHBhdGggZD0iTTc2IDEybDI4IDI4SDg0YTggOCAwIDAgMS04LThaIiBmaWxsPSIjOEY4N0UwIi8+PHJlY3QgeD0iMzgiIHk9IjM4IiB3aWR0aD0iMjYiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiNFREVCRkEiLz48cmVjdCB4PSIzOCIgeT0iNTYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhGODdFMCIvPjxyZWN0IHg9IjM4IiB5PSI3MiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjOEY4N0UwIi8+PHBhdGggZD0iTTM2IDEwMmM4LTE0IDE0LTE0IDE0LTVzNyA3IDEyIDAgOC01IDEwIDAgOSA0IDIwLTEiIHN0cm9rZT0iI0YyQUI2MiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4="
+  },
+  {
    "id": "regions",
    "name": "Regions",
    "description": "Money, language, tax and terms by country, with VAT numbers checked at the register of the EU.",
@@ -495,7 +508,8 @@
     "steps",
     "move",
     "visits",
-    "identity"
+    "identity",
+    "quotes"
    ],
    "panel": [
     "bridge",
