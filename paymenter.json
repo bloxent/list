@@ -197,6 +197,19 @@
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cGF0aCBkPSJNNjQgMTRMMTA4IDI4VjYyQzEwOCA5MCA4OCAxMDYgNjQgMTE2QzQwIDEwNiAyMCA5MCAyMCA2MlYyOFoiIGZpbGw9IiM4RTg3RTAiIHN0cm9rZT0iIzhFODdFMCIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTY0IDE0TDEwOCAyOFY2MkMxMDggOTAgODggMTA2IDY0IDExNloiIGZpbGw9IiM1NzUxOTkiIHN0cm9rZT0iIzU3NTE5OSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNjQiIGN5PSI1NSIgcj0iMTMiIGZpbGw9IiNGMkFCNjIiLz48cGF0aCBkPSJNNTkgNjBINjlMNzMgODVINTVaIiBmaWxsPSIjRjJBQjYyIiBzdHJva2U9IiNGMkFCNjIiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg=="
   },
   {
+   "id": "identity",
+   "name": "Identity",
+   "description": "Know who orders: papers, age and company, looked at by you or by Stripe, and deleted afterwards. And sign in with the account of a company.",
+   "program": "paymenter",
+   "panel": "1.6",
+   "version": "1.0.0",
+   "file": "https://github.com/bloxent/paymenter-identity/releases/download/v1.0.0/paymenter-identity-1.0.0.zip",
+   "sha256": "d2839a166d6d4ddd96b1f17519bddb97a58ea71f6a475ef12f82c1744a891308",
+   "author": "Bloxent by Zrzur",
+   "source": "https://github.com/bloxent/paymenter-identity",
+   "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxMCIgeT0iMjYiIHdpZHRoPSIxMDgiIGhlaWdodD0iNzYiIHJ4PSIxMiIgZmlsbD0iIzU3NTE5OSIvPjxwYXRoIGQ9Ik0xMCAzOGExMiAxMiAwIDAgMSAxMi0xMmg4NGExMiAxMiAwIDAgMSAxMiAxMnY2SDEwWiIgZmlsbD0iIzhFODdFMCIvPjxwYXRoIGQ9Ik00MiA1M2M3IDAgMTEgNSAxMSAxMnMtNCAxMi0xMSAxMi0xMS01LTExLTEyIDQtMTIgMTEtMTJaIiBmaWxsPSIjRjJBQjYyIi8+PHBhdGggZD0iTTIzIDk0YzAtOSA4LTEzIDE5LTEzczE5IDQgMTkgMTNaIiBmaWxsPSIjRjJBQjYyIi8+PHJlY3QgeD0iNzIiIHk9IjU4IiB3aWR0aD0iMzQiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiNFREVCRkEiLz48cmVjdCB4PSI3MiIgeT0iNzQiIHdpZHRoPSIyNCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhFODdFMCIvPjwvc3ZnPg=="
+  },
+  {
    "id": "insights",
    "name": "Insights",
    "description": "What comes in, what is still open, what comes in every month, who may leave and why others did.",
@@ -481,7 +494,8 @@
     "desk",
     "steps",
     "move",
-    "visits"
+    "visits",
+    "identity"
    ],
    "panel": [
     "bridge",
