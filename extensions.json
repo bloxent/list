@@ -837,17 +837,17 @@
    "author": "Zrzur",
    "date": "2026-12-31",
    "description": "Every server is a world of its own. A game look for the whole panel, with every colour in your hands.",
-   "file": "https://github.com/bloxent/roost/releases/download/v3.0.1/roost-3.0.1.blx",
+   "file": "https://github.com/bloxent/roost/releases/download/v3.0.2/roost-3.0.2.blx",
    "id": "roost",
    "name": "Roost",
-   "notes": "- On a phone the lists of bills and services in the shop fit again: a long name no longer makes the page wider than the screen",
+   "notes": "- The picture on top of a service in the shop stays when somebody changes between its pages\n- The box of a server keeps its full width after its page is pressed again\n- Our line at the end of a page names the address: Bloxent by zrzur.com\n- Tabs inside a box have the colour of the box in the admin area of the shop",
    "panel": "^2.0",
-   "sha256": "f418dab12f8c3b74c9691aeee7ed035e9dd8ece83c206c0af724873790797219",
+   "sha256": "02da6bd928522334c46ba6d9618bf6de5a33771ce447f1bbdc2f5faba6ecc274",
    "type": "theme",
-   "version": "3.0.1",
+   "version": "3.0.2",
    "icon": "https://raw.githubusercontent.com/bloxent/roost/main/art/icon.png",
    "source": "https://github.com/bloxent/roost",
-   "time": 1798728171
+   "time": 1798739511
   },
   {
    "author": "Zrzur",
