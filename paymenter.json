@@ -119,6 +119,19 @@
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxMCIgeT0iNDAiIHdpZHRoPSI1MiIgaGVpZ2h0PSI3NiIgcng9IjEyIiBmaWxsPSIjOEU4N0UwIi8+PHJlY3QgeD0iMjIiIHk9IjU0IiB3aWR0aD0iMjgiIGhlaWdodD0iNyIgcng9IjMuNSIgZmlsbD0iI0VBRTZGQyIvPjxyZWN0IHg9IjIyIiB5PSI2OCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiNFQUU2RkMiLz48Y2lyY2xlIGN4PSIzNiIgY3k9Ijk4IiByPSI3IiBmaWxsPSIjRjJBQjYyIi8+PHJlY3QgeD0iNjgiIHk9IjY2IiB3aWR0aD0iNTAiIGhlaWdodD0iNTAiIHJ4PSIxMiIgZmlsbD0iIzU3NTE5OSIvPjxyZWN0IHg9IjgwIiB5PSI4MCIgd2lkdGg9IjI2IiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiM4RTg3RTAiLz48Y2lyY2xlIGN4PSI5MyIgY3k9IjEwMSIgcj0iNS41IiBmaWxsPSIjRjJBQjYyIi8+PHBhdGggZD0iTTY2IDI2SDEwOE05NCAxMkwxMDkgMjZMOTQgNDAiIHN0cm9rZT0iI0YyQUI2MiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIi8+PC9zdmc+"
   },
   {
+   "id": "desk",
+   "name": "Desk",
+   "description": "A contact page, reports that find the server they are about by themselves, and notes, labels and things to do for your team.",
+   "program": "paymenter",
+   "panel": "1.6",
+   "version": "1.0.0",
+   "file": "https://github.com/bloxent/paymenter-desk/releases/download/v1.0.0/paymenter-desk-1.0.0.zip",
+   "sha256": "009d3f2cbffd90771237b77a6ce5ee0306d8ee50254f9e72bbdd4417591c7111",
+   "author": "Bloxent by Zrzur",
+   "source": "https://github.com/bloxent/paymenter-desk",
+   "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIyNiIgeT0iMTAiIHdpZHRoPSI3NiIgaGVpZ2h0PSI2NiIgcng9IjExIiBmaWxsPSIjRUFFNkZDIi8+PHJlY3QgeD0iNDAiIHk9IjI2IiB3aWR0aD0iMzQiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiNGMkFCNjIiLz48cmVjdCB4PSI0MCIgeT0iNDIiIHdpZHRoPSI0OCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI0Q5OEIzRiIvPjxwYXRoIGQ9Ik0xMCA2MmExMCAxMCAwIDAgMSAxMC0xMEgzOGE4IDggMCAwIDEgOCA3QzQ4IDY4IDU0IDczIDY0IDczUzgwIDY4IDgyIDU5YTggOCAwIDAgMSA4LTdIMTA4YTEwIDEwIDAgMCAxIDEwIDEwVjEwMmExNiAxNiAwIDAgMS0xNiAxNkgyNkExNiAxNiAwIDAgMSAxMCAxMDJaIiBmaWxsPSIjOEU4N0UwIi8+PHJlY3QgeD0iMjYiIHk9IjkyIiB3aWR0aD0iNzYiIGhlaWdodD0iOSIgcng9IjQuNSIgZmlsbD0iIzU3NTE5OSIvPjwvc3ZnPgo="
+  },
+  {
    "id": "domains",
    "name": "Domains",
    "description": "Sell domains, move them here, and point them at a game server with one click.",
@@ -412,7 +425,8 @@
     "answers",
     "backups",
     "words",
-    "chat"
+    "chat",
+    "desk"
    ],
    "panel": [
     "bridge",
