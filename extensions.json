@@ -837,17 +837,17 @@
    "author": "Zrzur",
    "date": "2026-12-31",
    "description": "Every server is a world of its own. A game look for the whole panel, with every colour in your hands.",
-   "file": "https://github.com/bloxent/roost/releases/download/v3.0.0/roost-3.0.0.blx",
+   "file": "https://github.com/bloxent/roost/releases/download/v3.0.1/roost-3.0.1.blx",
    "id": "roost",
    "name": "Roost",
-   "notes": "- **Your shop too.** Roost has a half for [Paymenter](https://paymenter.org) now, from the same source: the start page, products, order, cart, bills, services, tickets and account in the look of your panel. Choose a design once, and shop and panel wear it. See *The shop in pictures*\n- The shop begins like your panel does: the chosen game large, under it one tile for each, with processor, memory and disk. The design Roost itself stands first in the list, beside the 50 others\n- Loupe opens in the shop as well: see any page, pull its parts, change words, looks, blocks and links, and save. No file has to be changed\n- The admin area of the shop takes the colours, letters and corners of the design. One setting keeps it as Paymenter made it\n- 20 new designs, 50 in all. Premiere, Parade, Mosaic, Departures and Address are each arranged in their own way; Vista, Shelf, Satchel, Lobby, Inkline, Quickslot and Homestead begin with another idea of a page; Cobble, Scrapland, Arena, Coin-op, Saga, Party, Overtake and Orbit are like the menus o…\n- Every box of a design has one colour, those of other extensions too\n- Files stand in every server menu, and inner pages begin with one low row\n- On a phone two servers stand side by side, tables fit, and the narrow menu has a sign for the language\n- Extensions can ask for the corners of a box with `--box`\n- Arabic counts are written the right way",
+   "notes": "- On a phone the lists of bills and services in the shop fit again: a long name no longer makes the page wider than the screen",
    "panel": "^2.0",
-   "sha256": "aa17a9f9db0bab3e7838344d4c8d3b3b9bfd8a55749c48d0bfc4b5735cbd5ce6",
+   "sha256": "f418dab12f8c3b74c9691aeee7ed035e9dd8ece83c206c0af724873790797219",
    "type": "theme",
-   "version": "3.0.0",
+   "version": "3.0.1",
    "icon": "https://raw.githubusercontent.com/bloxent/roost/main/art/icon.png",
    "source": "https://github.com/bloxent/roost",
-   "time": 1798721190
+   "time": 1798728171
   },
   {
    "author": "Zrzur",
@@ -1273,11 +1273,11 @@
  ],
  "format": 1,
  "byteprint": {
-  "version": "0.7.1",
-  "file": "https://github.com/bloxent/bloxent/releases/download/v0.7.1/bloxent-0.7.1.pteroext",
-  "sha256": "3b59c6a77abc2952698775d985b23b55e4874b00999ffc8270615989195f01c7",
-  "date": "2026-12-29",
-  "notes": "- **An update of many extensions is one step.** `blx update` keeps what is there once, puts the new versions in a few at a time and looks at the panel after\n  each few. One `blx undo` brings every version back, with what was on and what was off. Before, each extension had a point of its own and only the last one went back\n- A new version that does not work goes back to the one before and is named with its reason. The others stay updated\n- The page Bloxent comes in the same step, and goes back with it\n- `blx install a b c` and several files in one line do the same: everything is checked first, then it goes in as one step\n- Cut off half way, `blx update` run again takes back what it had begun and starts anew. `blx undo --cut-off` works as before\n- On the page, **Update all** and the updates at night are one step too, and **History** has one press that takes the last step back\n- Fixed: a visitor could get an error page in the moment in which the page Bloxent itself was replaced"
+  "version": "0.8.0",
+  "file": "https://github.com/bloxent/bloxent/releases/download/v0.8.0/bloxent-0.8.0.pteroext",
+  "sha256": "ac3c6816c08c9692ddfa925be9160b19bd94239876eadded79f9d05e97772240",
+  "date": "2026-12-31",
+  "notes": "- **Your shop too.** `blx shop` does for [Paymenter](https://paymenter.org) what `blx` does for the panel: `install`, `update`, `undo`, `off`, `on`, `remove`,\n  `search`, `check`, `history`. It finds the shop by itself, installed directly or in Docker\n- Before every change the database and the old files are copied. An extension that makes the shop worse goes back by itself, and you read why\n- `blx shop kit host` sets up shop and panel in one step, `blx shop connect` pairs the two\n- The page **Bloxent** in the admin area of the shop does the same with a press. `install.sh -s -- --shop` brings it\n- For builders: `blx shop new MyNotes` starts an extension for Paymenter, `blx shop install ./MyNotes` tries it, `blx shop pack ./MyNotes` makes one zip of it\n- The extensions for the shop have a list of their own. Nothing changes for a panel, or for an older `blx`"
  },
  "kits": [
   {
