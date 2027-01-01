@@ -238,12 +238,12 @@
   {
    "id": "invoices",
    "name": "Invoices",
-   "description": "Four designs for invoices, readable in Arabic too, several bills paid as one, notes, and lists for the bookkeeping.",
+   "description": "Design your invoices on the sheet itself, or take one of four. Readable in Arabic too, several bills paid as one, notes, and lists for the bookkeeping.",
    "program": "paymenter",
    "panel": "1.6",
-   "version": "1.0.1",
-   "file": "https://github.com/bloxent/paymenter-invoices/releases/download/v1.0.1/paymenter-invoices-1.0.1.zip",
-   "sha256": "9ae4601aec63e51a907b14046e0c580d2025a41de243dfc0718f85bd427367ff",
+   "version": "1.1.0",
+   "file": "https://github.com/bloxent/paymenter-invoices/releases/download/v1.1.0/paymenter-invoices-1.1.0.zip",
+   "sha256": "8b438648e31350c46ee61c96b6726548e9022184bd8c3e3f7e07ecb7f870139f",
    "author": "Bloxent by Zrzur",
    "source": "https://github.com/bloxent/paymenter-invoices",
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cGF0aCBkPSJNMjQgMTRIMTA0VjExMkw5MSAxMDJMNzcuNSAxMTJMNjQgMTAyTDUwLjUwMCAxMTJMMzcgMTAyTDI0IDExMloiIGZpbGw9IiM4RTg3RTAiIHN0cm9rZT0iIzhFODdFMCIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMzgiIHk9IjMwIiB3aWR0aD0iMzQiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiNFQUU2RkMiLz48cmVjdCB4PSIzOCIgeT0iNDgiIHdpZHRoPSI1MiIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI0VBRTZGQyIvPjxyZWN0IHg9IjM4IiB5PSI3MCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjE1IiByeD0iNy41IiBmaWxsPSIjRjJBQjYyIi8+PC9zdmc+"
