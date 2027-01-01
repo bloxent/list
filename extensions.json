@@ -142,7 +142,7 @@
    "author": "Zrzur",
    "date": "2027-01-01",
    "description": "Your shop with Paymenter and your panel as one: people buy, their server is made, and they are in both with one sign-in.",
-   "file": "https://github.com/bloxent/bridge/releases/download/v1.1.1/bridge-1.1.1.blx",
+   "file": "https://github.com/bloxent/bridge/releases/download/v1.2.0/bridge-1.2.0.blx",
    "id": "bridge",
    "keywords": [
     "paymenter",
@@ -152,13 +152,13 @@
    ],
    "license": "PolyForm-Perimeter-1.0.0",
    "name": "Bridge",
-   "notes": "- The shop learns the name of the node a server stands on, so that Books can count what each node earns",
+   "notes": "- The shop can take the plans of Seasons, so that shop and panel celebrate the same days",
    "panel": "^2.0",
-   "sha256": "3379584239f24381fc3d6cec9d1668e6417e10f6b05e1120acabd03317073299",
-   "version": "1.1.1",
+   "sha256": "e6d56a6a8152dcdd4e7cd4e5a9f04f637d27ee25441afa8a736ee1002197ca56",
+   "version": "1.2.0",
    "icon": "https://raw.githubusercontent.com/bloxent/bridge/main/art/icon.png",
    "source": "https://github.com/bloxent/bridge",
-   "time": 1798741483
+   "time": 1798810661
   },
   {
    "author": "Zrzur",
