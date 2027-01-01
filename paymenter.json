@@ -72,9 +72,9 @@
    "description": "Your shop and your Pterodactyl panel as one: buying makes the server, one sign-in for both, and customers run their server from the shop.",
    "program": "paymenter",
    "panel": "1.6",
-   "version": "1.1.0",
-   "file": "https://github.com/bloxent/paymenter-bridge/releases/download/v1.1.0/paymenter-bridge-1.1.0.zip",
-   "sha256": "eec2b2598a58e8882a4cc9d2e50fbf6f875b98ddee535e7a9607122709fd2565",
+   "version": "1.2.0",
+   "file": "https://github.com/bloxent/paymenter-bridge/releases/download/v1.2.0/paymenter-bridge-1.2.0.zip",
+   "sha256": "aef711337e8279fde87a07be43760327b79f091e36e26877a03a808ed4dbef24",
    "author": "Bloxent by Zrzur",
    "source": "https://github.com/bloxent/paymenter-bridge",
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cGF0aCBkPSJNMTQgODRDMzAgMjYgOTggMjYgMTE0IDg0IiBzdHJva2U9IiNGMkFCNjIiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik00MCA1MlY4MiIgc3Ryb2tlPSIjRkZEOEFFIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik02NCA0NFY4MiIgc3Ryb2tlPSIjRkZEOEFFIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik04OCA1MlY4MiIgc3Ryb2tlPSIjRkZEOEFFIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIvPjxyZWN0IHg9IjQiIHk9IjgyIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjE0IiByeD0iNyIgZmlsbD0iIzhFODdFMCIvPjxyZWN0IHg9IjE2IiB5PSIxMDAiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjUiIGZpbGw9IiM1NzUxOTkiLz48cmVjdCB4PSI5NCIgeT0iMTAwIiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHJ4PSI1IiBmaWxsPSIjNTc1MTk5Ii8+PC9zdmc+"
