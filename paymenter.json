@@ -407,12 +407,12 @@
   {
    "id": "rules",
    "name": "Rules",
-   "description": "When this happens, then do that: letters, tickets, credit and signed messages to other programs, without a line of code.",
+   "description": "When this happens, then do that: letters, tickets, credit, late charges, a new try of a payment and signed messages. With days of grace for each product.",
    "program": "paymenter",
    "panel": "1.6",
-   "version": "1.0.0",
-   "file": "https://github.com/bloxent/paymenter-rules/releases/download/v1.0.0/paymenter-rules-1.0.0.zip",
-   "sha256": "3af203a46bf1d6237f21d97009ed64f6f88187e79580bab12c6021b9a8193176",
+   "version": "1.1.0",
+   "file": "https://github.com/bloxent/paymenter-rules/releases/download/v1.1.0/paymenter-rules-1.1.0.zip",
+   "sha256": "cd2502ea206f522304dd3c13dcb18986d38cd4b73a6253bd3074faa27cb40f3d",
    "author": "Bloxent by Zrzur",
    "source": "https://github.com/bloxent/paymenter-rules",
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cGF0aCBkPSJNMzggNjRINjJNNjIgNjRDNzggNjQgNzIgMzIgOTAgMzJNNjIgNjRDNzggNjQgNzIgOTYgOTAgOTYiIHN0cm9rZT0iIzU3NTE5OSIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSI4IiB5PSI0MiIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjQ0IiByeD0iMTMiIGZpbGw9IiNGMkFCNjIiLz48cGF0aCBkPSJNMzMgNTFMMjEgNjdIMjlMMjcgNzdMMzkgNjFIMzFaIiBmaWxsPSIjRkZGMUUwIiBzdHJva2U9IiNGRkYxRTAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc4IiB5PSIxMiIgd2lkdGg9IjQyIiBoZWlnaHQ9IjM4IiByeD0iMTIiIGZpbGw9IiM4RTg3RTAiLz48cmVjdCB4PSI4OSIgeT0iMjcuNSIgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiNFQUU2RkMiLz48cmVjdCB4PSI3OCIgeT0iNzgiIHdpZHRoPSI0MiIgaGVpZ2h0PSIzOCIgcng9IjEyIiBmaWxsPSIjOEU4N0UwIi8+PHJlY3QgeD0iODkiIHk9IjkzLjUiIHdpZHRoPSIyMCIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRUFFNkZDIi8+PC9zdmc+"
