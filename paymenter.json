@@ -251,12 +251,12 @@
   {
    "id": "letters",
    "name": "Letters",
-   "description": "News by e-mail, reminders and letters that go out by themselves, in one look with everything your shop sends.",
+   "description": "The letters of your shop built of parts in seven languages, news, reminders that go out by themselves, and notices by Telegram and SMS.",
    "program": "paymenter",
    "panel": "1.6",
-   "version": "1.0.1",
-   "file": "https://github.com/bloxent/paymenter-letters/releases/download/v1.0.1/paymenter-letters-1.0.1.zip",
-   "sha256": "0657d020bf2f16076df1a63383f04e6eddec1ceccda6fa19b999348ae39962c9",
+   "version": "1.1.0",
+   "file": "https://github.com/bloxent/paymenter-letters/releases/download/v1.1.0/paymenter-letters-1.1.0.zip",
+   "sha256": "2f71537239a8cc5b8bc4b4f8d6d4fea348746ffacd1c742f1c2c8c2f1f4fd9e5",
    "author": "Bloxent by Zrzur",
    "source": "https://github.com/bloxent/paymenter-letters",
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSI4IiB5PSIyNCIgd2lkdGg9IjExMiIgaGVpZ2h0PSI4MiIgcng9IjE2IiBmaWxsPSIjOEU4N0UwIi8+PHBhdGggZD0iTTE2IDk4TDUyIDY0SDc2TDExMiA5OGExNiAxNiAwIDAgMS04IDhIMjRhMTYgMTYgMCAwIDEtOC04WiIgZmlsbD0iIzU3NTE5OSIvPjxwYXRoIGQ9Ik0xMCAzNGExNiAxNiAwIDAgMSAxNC0xMEgxMDRhMTYgMTYgMCAwIDEgMTQgMTBMNzQgNzFhMTYgMTYgMCAwIDEtMjAgMFoiIGZpbGw9IiNGMkFCNjIiLz48L3N2Zz4="
