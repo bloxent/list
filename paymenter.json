@@ -264,12 +264,12 @@
   {
    "id": "machines",
    "name": "Machines",
-   "description": "Sell whole servers: on your own Proxmox nodes, at Hetzner Cloud, DigitalOcean or Linode.",
+   "description": "Sell whole servers: on your own Proxmox, VirtFusion or Virtualizor, at Hetzner, OVHcloud, DigitalOcean or Linode.",
    "program": "paymenter",
    "panel": "1.6",
-   "version": "0.11.0",
-   "file": "https://github.com/bloxent/paymenter-machines/releases/download/v0.11.0/paymenter-machines-0.11.0.zip",
-   "sha256": "e898fe6c000b8fd49f440769a114795ff4cfffeb2f9fb587c9aa272ce452a7ff",
+   "version": "0.11.1",
+   "file": "https://github.com/bloxent/paymenter-machines/releases/download/v0.11.1/paymenter-machines-0.11.1.zip",
+   "sha256": "a39c56a13254c984d95506ebff183dd3bdb53d8984a899ce8cb1efd60b3140d3",
    "author": "Bloxent by Zrzur",
    "source": "https://github.com/bloxent/paymenter-machines",
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxMiIgeT0iMTIiIHdpZHRoPSIxMDQiIGhlaWdodD0iMzAiIHJ4PSIxMCIgZmlsbD0iIzhFODdFMCIvPjxyZWN0IHg9IjEyIiB5PSI0OSIgd2lkdGg9IjEwNCIgaGVpZ2h0PSIzMCIgcng9IjEwIiBmaWxsPSIjNTc1MTk5Ii8+PHJlY3QgeD0iMTIiIHk9Ijg2IiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjMwIiByeD0iMTAiIGZpbGw9IiM4RTg3RTAiLz48Y2lyY2xlIGN4PSIyOCIgY3k9IjI3IiByPSI1LjUiIGZpbGw9IiNGMkFCNjIiLz48Y2lyY2xlIGN4PSIyOCIgY3k9IjY0IiByPSI1LjUiIGZpbGw9IiNGMkFCNjIiLz48Y2lyY2xlIGN4PSIyOCIgY3k9IjEwMSIgcj0iNS41IiBmaWxsPSIjRjJBQjYyIi8+PHJlY3QgeD0iNjYiIHk9IjIzLjUiIHdpZHRoPSIzNiIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRUFFNkZDIi8+PHJlY3QgeD0iNjYiIHk9IjYwLjUiIHdpZHRoPSIzNiIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRUFFNkZDIi8+PHJlY3QgeD0iNjYiIHk9Ijk3LjUiIHdpZHRoPSIzNiIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRUFFNkZDIi8+PC9zdmc+"
