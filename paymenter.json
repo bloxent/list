@@ -397,9 +397,9 @@
    "description": "One design for your shop and your panel. Choose it once, both wear it.",
    "program": "paymenter",
    "panel": "1.6",
-   "version": "3.0.3",
-   "file": "https://github.com/bloxent/roost/releases/download/v3.0.3/paymenter-roost-3.0.3.zip",
-   "sha256": "e080728d01750113f7190fab1ef780048fe64d25d6a7727c3be40649b78efa93",
+   "version": "3.1.0",
+   "file": "https://github.com/bloxent/roost/releases/download/v3.1.0/paymenter-roost-3.1.0.zip",
+   "sha256": "8829f62c330938f342edc5d4bcfe136bd3001afe620b49d589f695893977cdf9",
    "author": "Bloxent by Zrzur",
    "source": "https://github.com/bloxent/roost",
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48bWFzayBpZD0iciI+PHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI4OCIgY3k9Ijg4IiByPSIxMyIgZmlsbD0iIzAwMCIvPjwvbWFzaz48ZyBtYXNrPSJ1cmwoI3IpIj48cGF0aCBkPSJNNjQgMTBDMzMgMTAgMTAgMzQgMTAgNjRTMzMgMTE4IDY0IDExOEM3OCAxMTggNzQgMTA0IDc4IDk0QzgyIDgyIDExOCA5MiAxMTggNjJDMTE4IDMyIDk0IDEwIDY0IDEwWiIgZmlsbD0iIzhFODdFMCIvPjwvZz48Y2lyY2xlIGN4PSIzNyIgY3k9IjUwIiByPSIxMCIgZmlsbD0iI0YyQUI2MiIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iMzQiIHI9IjEwIiBmaWxsPSIjRUFFNkZDIi8+PGNpcmNsZSBjeD0iOTEiIGN5PSI1MCIgcj0iMTAiIGZpbGw9IiM1NzUxOTkiLz48Y2lyY2xlIGN4PSIzNiIgY3k9IjgwIiByPSIxMCIgZmlsbD0iI0ZGRDhBRSIvPjwvc3ZnPg=="
@@ -416,6 +416,19 @@
    "author": "Bloxent by Zrzur",
    "source": "https://github.com/bloxent/paymenter-rules",
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cGF0aCBkPSJNMzggNjRINjJNNjIgNjRDNzggNjQgNzIgMzIgOTAgMzJNNjIgNjRDNzggNjQgNzIgOTYgOTAgOTYiIHN0cm9rZT0iIzU3NTE5OSIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSI4IiB5PSI0MiIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjQ0IiByeD0iMTMiIGZpbGw9IiNGMkFCNjIiLz48cGF0aCBkPSJNMzMgNTFMMjEgNjdIMjlMMjcgNzdMMzkgNjFIMzFaIiBmaWxsPSIjRkZGMUUwIiBzdHJva2U9IiNGRkYxRTAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc4IiB5PSIxMiIgd2lkdGg9IjQyIiBoZWlnaHQ9IjM4IiByeD0iMTIiIGZpbGw9IiM4RTg3RTAiLz48cmVjdCB4PSI4OSIgeT0iMjcuNSIgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiNFQUU2RkMiLz48cmVjdCB4PSI3OCIgeT0iNzgiIHdpZHRoPSI0MiIgaGVpZ2h0PSIzOCIgcng9IjEyIiBmaWxsPSIjOEU4N0UwIi8+PHJlY3QgeD0iODkiIHk9IjkzLjUiIHdpZHRoPSIyMCIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjRUFFNkZDIi8+PC9zdmc+"
+  },
+  {
+   "id": "seasons",
+   "name": "Seasons",
+   "description": "Dress your shop for Ramadan, both Eids, Christmas, New Year and 25 more celebrations, or for the season. The right days come by themselves, and everybody can switch it off.",
+   "program": "paymenter",
+   "panel": "1.6",
+   "version": "1.0.0",
+   "file": "https://github.com/bloxent/paymenter-seasons/releases/download/v1.0.0/paymenter-seasons-1.0.0.zip",
+   "sha256": "742e511a970cfbe7955ef5dde780b2805650dd8662d62bbd1ebb6767ba515529",
+   "author": "Bloxent by Zrzur",
+   "source": "https://github.com/bloxent/paymenter-seasons",
+   "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxMiIgeT0iMjAiIHdpZHRoPSIxMDQiIGhlaWdodD0iOTgiIHJ4PSIyMSIgZmlsbD0iIzhFODdFMCIvPjxwYXRoIGQ9Ik0xMiA0OFY0MWEyMSAyMSAwIDAgMSAyMS0yMUg5NWEyMSAyMSAwIDAgMSAyMSAyMVY0OFoiIGZpbGw9IiNGMkFCNjIiLz48cmVjdCB4PSIzNSIgeT0iOCIgd2lkdGg9IjExIiBoZWlnaHQ9IjI0IiByeD0iNS41IiBmaWxsPSIjRUFFNkZDIi8+PHJlY3QgeD0iODIiIHk9IjgiIHdpZHRoPSIxMSIgaGVpZ2h0PSIyNCIgcng9IjUuNSIgZmlsbD0iI0VBRTZGQyIvPjxwYXRoIGQ9Ik03MiA1OEEyNSAyNSAwIDEgMCA4NSA5NkEyMSAyMSAwIDEgMSA3MiA1OFoiIGZpbGw9IiNFQUU2RkMiLz48L3N2Zz4="
   },
   {
    "id": "services",
