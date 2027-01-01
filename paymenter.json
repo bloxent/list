@@ -160,12 +160,12 @@
   {
    "id": "downloads",
    "name": "Downloads",
-   "description": "Sell files with versions, keys from a list and licenses for your own programs, with a signed answer to whoever asks.",
+   "description": "Sell files with versions and the name of the buyer inside, keys from a list and licenses for your own programs, with a signed answer to whoever asks.",
    "program": "paymenter",
    "panel": "1.6",
-   "version": "1.0.1",
-   "file": "https://github.com/bloxent/paymenter-downloads/releases/download/v1.0.1/paymenter-downloads-1.0.1.zip",
-   "sha256": "8c050265306fc34017bb9aac24d2e06dc93b811d4cb47ca1ca7a7fdee1b64b8f",
+   "version": "1.1.0",
+   "file": "https://github.com/bloxent/paymenter-downloads/releases/download/v1.1.0/paymenter-downloads-1.1.0.zip",
+   "sha256": "61bcfcaa872dee61733062ae272397e869a9b73d56cf6417b23db50ca19ed365",
    "author": "Bloxent by Zrzur",
    "source": "https://github.com/bloxent/paymenter-downloads",
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cGF0aCBkPSJNMzYgMTJINzJMMTAyIDQyVjEwNGExMiAxMiAwIDAgMS0xMiAxMkgzNmExMiAxMiAwIDAgMS0xMi0xMlYyNGExMiAxMiAwIDAgMSAxMi0xMloiIGZpbGw9IiM4RTg3RTAiLz48cGF0aCBkPSJNNzIgMTJMMTAyIDQySDgyYTEwIDEwIDAgMCAxLTEwLTEwWiIgZmlsbD0iIzU3NTE5OSIvPjxwYXRoIGQ9Ik02MyA1MlY5ME00NiA3NUw2MyA5Mkw4MCA3NSIgc3Ryb2tlPSIjRjJBQjYyIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiLz48L3N2Zz4="
