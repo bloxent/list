@@ -837,17 +837,17 @@
    "author": "Zrzur",
    "date": "2027-01-01",
    "description": "Every server is a world of its own. A game look for the whole panel, with every colour in your hands.",
-   "file": "https://github.com/byteprinthq/roost/releases/download/v3.0.3/roost-3.0.3.byp",
+   "file": "https://github.com/byteprinthq/roost/releases/download/v3.1.0/roost-3.1.0.byp",
    "id": "roost",
    "name": "Roost",
-   "notes": "- Several shops on one Paymenter can each wear a design of their own. Our extension Partners uses this for the shops of your partners",
+   "notes": "- **Trail**, a new design for worlds to explore: a path goes from server to server in the panel, and from game to game in the shop. 51 designs now. The path can be chosen for any other design too, in Loupe, Servers\n- The shop can be put on the home screen of a phone or computer and opens like an app. The bar of a phone takes the colour of the design\n- Everybody in the shop can choose a picture of their own. Without one you decide: Gravatar, or letters drawn by the shop\n- Services in the shop fill their row again in the designs that show them as lanes",
    "panel": "^2.0",
-   "sha256": "60efe253d3c95b8e532846faf7e3f4365fe855819d6c97dd2145e317a945ca9e",
+   "sha256": "54b01ced54425fb5862b16d59055ef3a566ba0283930e43f760cd2f5d8f6c6e8",
    "type": "theme",
-   "version": "3.0.3",
+   "version": "3.1.0",
    "icon": "https://raw.githubusercontent.com/bloxent/roost/main/art/icon.png",
    "source": "https://github.com/byteprinthq/roost",
-   "time": 1798766713
+   "time": 1798800438
   },
   {
    "author": "Zrzur",
