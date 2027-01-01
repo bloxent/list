@@ -314,6 +314,19 @@
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48bWFzayBpZD0icCI+PHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSIyNyIgeT0iMTYiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTIwIiByeD0iMjAiIGZpbGw9IiMwMDAiLz48L21hc2s+PGcgbWFzaz0idXJsKCNwKSI+PHJlY3QgeD0iMTQiIHk9IjgiIHdpZHRoPSI3NiIgaGVpZ2h0PSI5NiIgcng9IjE1IiBmaWxsPSIjNTc1MTk5Ii8+PC9nPjxyZWN0IHg9IjM0IiB5PSIyMyIgd2lkdGg9IjgwIiBoZWlnaHQ9Ijk2IiByeD0iMTUiIGZpbGw9IiM4RTg3RTAiLz48cGF0aCBkPSJNODYgMjNIMTAyVjUzTDk0IDQ2TDg2IDUzWiIgZmlsbD0iI0YyQUI2MiIvPjxyZWN0IHg9IjQ4IiB5PSI2MyIgd2lkdGg9IjUwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjRUFFNkZDIi8+PHJlY3QgeD0iNDgiIHk9Ijc5IiB3aWR0aD0iNTAiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiNFQUU2RkMiLz48cmVjdCB4PSI0OCIgeT0iOTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI0VBRTZGQyIvPjwvc3ZnPg=="
   },
   {
+   "id": "partners",
+   "name": "Partners",
+   "description": "Shops under the name of your partners: their own address, logo and design, their own prices on top of yours, and a book of what they earn.",
+   "program": "paymenter",
+   "panel": "1.6",
+   "version": "1.0.0",
+   "file": "https://github.com/bloxent/paymenter-partners/releases/download/v1.0.0/paymenter-partners-1.0.0.zip",
+   "sha256": "aabf19233ecd8e27c94ea4e049e89068c5c13634557dab0a11261b17594e5651",
+   "author": "Bloxent by Zrzur",
+   "source": "https://github.com/bloxent/paymenter-partners",
+   "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+PHJlY3QgeD0iNDQiIHk9IjMwIiB3aWR0aD0iNzQiIGhlaWdodD0iODQiIHJ4PSIxMCIgZmlsbD0iIzU3NTE5OSIvPjxwYXRoIGQ9Ik00MCAyMGg4MnYxNGExMSAxMSAwIDAgMS0yMC41MDAgMCAxMSAxMSAwIDAgMS0yMC41MDAgMCAxMSAxMSAwIDAgMS0yMC41MDAgMCAxMSAxMSAwIDAgMS0yMC41MDAgMHoiIGZpbGw9IiM4RTg3RTAiLz48cmVjdCB4PSI5MiIgeT0iNjAiIHdpZHRoPSIxNiIgaGVpZ2h0PSIyMiIgcng9IjUiIGZpbGw9IiNGRkUzQzIiLz48cmVjdCB4PSIxNCIgeT0iNTYiIHdpZHRoPSI2OCIgaGVpZ2h0PSI1OCIgcng9IjEwIiBmaWxsPSIjRkZFM0MyIi8+PHBhdGggZD0iTTggNDZoODB2MTNhMTAgMTAgMCAwIDEtMjAgMCAxMCAxMCAwIDAgMS0yMCAwIDEwIDEwIDAgMCAxLTIwIDAgMTAgMTAgMCAwIDEtMjAgMHoiIGZpbGw9IiNGMkFCNjIiLz48cmVjdCB4PSIyNCIgeT0iODIiIHdpZHRoPSIyMiIgaGVpZ2h0PSIxNiIgcng9IjUiIGZpbGw9IiM4RTg3RTAiLz48cmVjdCB4PSI1NiIgeT0iODIiIHdpZHRoPSIxNiIgaGVpZ2h0PSIzMiIgcng9IjUiIGZpbGw9IiM1NzUxOTkiLz48L3N2Zz4="
+  },
+  {
    "id": "pay",
    "name": "Pay",
    "description": "Twenty-two payment providers in one extension, from Revolut and GoCardless to Razorpay, Mercado Pago and Midtrans. Every key is tried before the first customer sees it.",
@@ -384,9 +397,9 @@
    "description": "One design for your shop and your panel. Choose it once, both wear it.",
    "program": "paymenter",
    "panel": "1.6",
-   "version": "3.0.2",
-   "file": "https://github.com/bloxent/roost/releases/download/v3.0.2/paymenter-roost-3.0.2.zip",
-   "sha256": "957022b43424c48a11356c08cf00b4957c7d85004421e2a790eaffacbc4e1786",
+   "version": "3.0.3",
+   "file": "https://github.com/bloxent/roost/releases/download/v3.0.3/paymenter-roost-3.0.3.zip",
+   "sha256": "e080728d01750113f7190fab1ef780048fe64d25d6a7727c3be40649b78efa93",
    "author": "Bloxent by Zrzur",
    "source": "https://github.com/bloxent/roost",
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48bWFzayBpZD0iciI+PHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI4OCIgY3k9Ijg4IiByPSIxMyIgZmlsbD0iIzAwMCIvPjwvbWFzaz48ZyBtYXNrPSJ1cmwoI3IpIj48cGF0aCBkPSJNNjQgMTBDMzMgMTAgMTAgMzQgMTAgNjRTMzMgMTE4IDY0IDExOEM3OCAxMTggNzQgMTA0IDc4IDk0QzgyIDgyIDExOCA5MiAxMTggNjJDMTE4IDMyIDk0IDEwIDY0IDEwWiIgZmlsbD0iIzhFODdFMCIvPjwvZz48Y2lyY2xlIGN4PSIzNyIgY3k9IjUwIiByPSIxMCIgZmlsbD0iI0YyQUI2MiIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iMzQiIHI9IjEwIiBmaWxsPSIjRUFFNkZDIi8+PGNpcmNsZSBjeD0iOTEiIGN5PSI1MCIgcj0iMTAiIGZpbGw9IiM1NzUxOTkiLz48Y2lyY2xlIGN4PSIzNiIgY3k9IjgwIiByPSIxMCIgZmlsbD0iI0ZGRDhBRSIvPjwvc3ZnPg=="
