@@ -384,9 +384,9 @@
    "description": "What people who paid say about your products, with your answers. Honest: a bad opinion is no reason to hide one.",
    "program": "paymenter",
    "panel": "1.6",
-   "version": "1.0.1",
-   "file": "https://github.com/bloxent/paymenter-reviews/releases/download/v1.0.1/paymenter-reviews-1.0.1.zip",
-   "sha256": "6c25a993be4313b035d12a8431f5dc11531d87499502531a12157aebcbb12ce8",
+   "version": "1.1.0",
+   "file": "https://github.com/bloxent/paymenter-reviews/releases/download/v1.1.0/paymenter-reviews-1.1.0.zip",
+   "sha256": "5f3509d0085567a6a04ca6b8b3993c95c16b39f3a6ba19ceb9361f1706b3072d",
    "author": "Bloxent by Zrzur",
    "source": "https://github.com/bloxent/paymenter-reviews",
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSIxMDgiIGhlaWdodD0iODQiIHJ4PSIxNiIgZmlsbD0iIzhFODdFMCIvPjxwYXRoIGQ9Ik0zMCA5MFYxMDlMNTIgOTBaIiBmaWxsPSIjOEU4N0UwIiBzdHJva2U9IiM4RTg3RTAiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik02NCAyNUw3Mi41MDAgNDIuNTAwTDkxLjUwMCA0NUw3Ny41MDAgNTguNTAwTDgxIDc3LjUwMEw2NCA2OC41MDBMNDcgNzcuNTAwTDUwLjUwMCA1OC41MDBMMzYuNTAwIDQ1TDU1LjUwMCA0Mi41MDBaIiBmaWxsPSIjRjJBQjYyIiBzdHJva2U9IiNGMkFCNjIiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg=="
