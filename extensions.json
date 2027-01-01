@@ -2,7 +2,7 @@
  "extensions": [
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Claude Code or another AI program works on your servers, with your rights, a level you choose and a list of every step.",
    "file": "https://github.com/bloxent/aiaccess/releases/download/v1.0.1/aiaccess-1.0.1.blx",
    "id": "aiaccess",
@@ -25,7 +25,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Hear at once when something happens to your server: on Zrzur, by email, Telegram, ntfy, Slack or at an address of your own.",
    "file": "https://github.com/bloxent/alerts/releases/download/v1.1.2/alerts-1.1.2.blx",
    "id": "alerts",
@@ -41,7 +41,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "For bots, websites and programs: code from Git, settings, packages, start file, and why it stopped.",
    "file": "https://github.com/bloxent/apps/releases/download/v1.0.4/apps-1.0.4.blx",
    "id": "apps",
@@ -66,7 +66,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Map, mods, rates, players, wipes and clusters for ARK: Survival Evolved and Ascended servers.",
    "file": "https://github.com/bloxent/arktools/releases/download/v1.0.5/arktools-1.0.5.blx",
    "id": "arktools",
@@ -82,7 +82,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "When this happens, do that: rules for a server, put together by choosing.",
    "file": "https://github.com/bloxent/automation/releases/download/v1.2.1/automation-1.2.1.blx",
    "id": "automation",
@@ -98,7 +98,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Encrypted backups that only save what changed, with single files to bring back, a plan and regular checks.",
    "file": "https://github.com/bloxent/backups-plus/releases/download/v1.1.1/backups-plus-1.1.1.blx",
    "id": "backups-plus",
@@ -114,7 +114,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Build and host bots for Zrzur: from the token to online in a few steps, ready modules with forms, and every error in plain words.",
    "file": "https://github.com/bloxent/botstudio/releases/download/v1.0.1/botstudio-1.0.1.blx",
    "id": "botstudio",
@@ -140,7 +140,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Your shop with Paymenter and your panel as one: people buy, their server is made, and they are in both with one sign-in.",
    "file": "https://github.com/bloxent/bridge/releases/download/v1.1.1/bridge-1.1.1.blx",
    "id": "bridge",
@@ -162,7 +162,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Resources, permissions, people and builds of a FiveM or RedM server, without editing files by hand.",
    "file": "https://github.com/bloxent/cfxtools/releases/download/v1.0.4/cfxtools-1.0.4.blx",
    "id": "cfxtools",
@@ -178,7 +178,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "A console you like to use: own buttons for commands, suggestions while you type, search, colours, and a small console on every page.",
    "file": "https://github.com/bloxent/commands/releases/download/v1.1.3/commands-1.1.3.blx",
    "id": "commands",
@@ -194,7 +194,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "The settings files of a game server as clear forms, for Minecraft, Rust, ARK, Palworld and more.",
    "file": "https://github.com/bloxent/config/releases/download/v1.0.5/config-1.0.5.blx",
    "id": "config",
@@ -210,7 +210,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "People make their own servers within the share you give them. Only what runs counts, if you like: five servers may be kept, and those that fit may run.",
    "file": "https://github.com/bloxent/creator/releases/download/v1.0.0/creator-1.0.0.blx",
    "id": "creator",
@@ -232,7 +232,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Everything a Counter-Strike 2 server needs in one place: maps and modes, players, settings as a form, Metamod and CounterStrikeSharp with their plugins, admins, and the plugin line back after every update.",
    "file": "https://github.com/bloxent/cs2/releases/download/v1.0.1/cs2-1.0.1.blx",
    "id": "cs2",
@@ -248,7 +248,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "MySQL, PostgreSQL, MongoDB and Redis for every server, and a desk for them: rows, documents and keys, SQL, import, export, copies by plan.",
    "file": "https://github.com/bloxent/databases-plus/releases/download/v2.0.3/databases-plus-2.0.3.blx",
    "id": "databases-plus",
@@ -275,7 +275,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Everything a Don't Starve Together server needs in one place: the surface and the caves, every setting as a form, the Klei token, how the world is, players and bans, Workshop mods, copies of the world, going back in time, and planned restarts.",
    "file": "https://github.com/bloxent/dontstarve/releases/download/v1.0.2/dontstarve-1.0.2.blx",
    "id": "dontstarve",
@@ -291,7 +291,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Use the same server for another game, and come back to the one before.",
    "file": "https://github.com/bloxent/eggs/releases/download/v1.1.4/eggs-1.1.4.blx",
    "id": "eggs",
@@ -307,7 +307,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Everything a Factorio server needs in one place: settings as a form, new maps with a real preview, saves with a way back, players, mods from the portal, versions and planned restarts.",
    "file": "https://github.com/bloxent/factorio/releases/download/v1.0.3/factorio-1.0.3.blx",
    "id": "factorio",
@@ -323,7 +323,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Folders beside the list, tabs, archives, tables, NBT and databases in the browser, large uploads that go on after a break, search and earlier versions.",
    "file": "https://github.com/bloxent/files/releases/download/v2.0.3/files-2.0.3.blx",
    "id": "files",
@@ -351,7 +351,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Administrators work on many servers at once: move, resize, start, stop, suspend, with a plan first and a way back.",
    "file": "https://github.com/bloxent/fleet/releases/download/v1.1.1/fleet-1.1.1.blx",
    "id": "fleet",
@@ -373,7 +373,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Everything a Garry's Mod server needs in one place: Lua errors by addon, settings as a form, Workshop and folder addons, what players download, game modes, maps, players and bans, ULX admins, copies of the data and planned restarts.",
    "file": "https://github.com/bloxent/garrysmod/releases/download/v1.0.1/garrysmod-1.0.1.blx",
    "id": "garrysmod",
@@ -389,7 +389,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Ask why your server does not start and get an answer that fits it. Repairs are shown first and happen only when you press.",
    "file": "https://github.com/bloxent/helper/releases/download/v1.1.1/helper-1.1.1.blx",
    "id": "helper",
@@ -412,7 +412,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Signed messages to an address of your own for everything that happens on the panel, and an honest address that says whether everything is well.",
    "file": "https://github.com/bloxent/hooks/releases/download/v1.0.1/hooks-1.0.1.blx",
    "id": "hooks",
@@ -435,7 +435,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Everything a Hytale server needs in one place: the server as one card, settings as forms, worlds with a way back, players with their rights, mods checked against the exact version of the game before an update breaks them, and planned restarts.",
    "file": "https://github.com/bloxent/hytale/releases/download/v1.0.0/hytale-1.0.0.blx",
    "id": "hytale",
@@ -451,7 +451,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Move a server here from another host: from another panel, SFTP, FTP, an archive or git, with a check at the end.",
    "file": "https://github.com/bloxent/importer/releases/download/v1.0.5/importer-1.0.5.blx",
    "id": "importer",
@@ -474,7 +474,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "What servers and nodes used over hours, days and weeks, and what follows from it.",
    "file": "https://github.com/bloxent/insights/releases/download/v1.1.1/insights-1.1.1.blx",
    "id": "insights",
@@ -490,7 +490,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Why is my Minecraft server slow, and what do I do? One clear answer, a picture of what fills each tick, the causes with their evidence, speed settings as a form with a way back, measurements before and after, and the slow moments of the last days.",
    "file": "https://github.com/bloxent/lag/releases/download/v1.0.1/lag-1.0.1.blx",
    "id": "lag",
@@ -506,7 +506,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "The whole panel in seven languages, right to left for Arabic, and every text yours to change.",
    "file": "https://github.com/bloxent/languages/releases/download/v1.0.5/languages-1.0.5.blx",
    "id": "languages",
@@ -522,7 +522,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Well-known games, ready made: add one with a press instead of hunting for egg files.",
    "file": "https://github.com/bloxent/library/releases/download/v1.0.3/library-1.0.3.blx",
    "id": "library",
@@ -538,7 +538,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Find out why a server does not run: every log in one place, known problems in plain words, and links for helpers without private things.",
    "file": "https://github.com/bloxent/logs/releases/download/v1.1.1/logs-1.1.1.blx",
    "id": "logs",
@@ -561,7 +561,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "The panel's letters in your own words and look, written like a letter. Letters to all or some people, sent in small steps, and a list of what went out and what failed.",
    "file": "https://github.com/bloxent/mail/releases/download/v1.0.0/mail-1.0.0.blx",
    "id": "mail",
@@ -584,7 +584,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Find, install, update and remove plugins, mods, modpacks, data packs and resource packs, let Bedrock players in, and look after the add-ons of a Bedrock server.",
    "file": "https://github.com/bloxent/market/releases/download/v1.3.1/market-1.3.1.blx",
    "id": "market",
@@ -610,7 +610,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "What people read in their Minecraft server list while your server is off, starts, is stopped for work, installs or is suspended. Joining can wake it.",
    "file": "https://github.com/bloxent/motd/releases/download/v1.0.5/motd-1.0.5.blx",
    "id": "motd",
@@ -632,7 +632,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Connect your Minecraft servers behind one Velocity or BungeeCord proxy without editing a file by hand. If you remove it while it is switched on, nothing of it stays.",
    "file": "https://github.com/bloxent/network/releases/download/v1.1.4/network-1.1.4.blx",
    "id": "network",
@@ -648,7 +648,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Tell people about news, planned work and trouble where they look anyway, and show guests on a status page what answers: nodes, websites, ports and game servers.",
    "file": "https://github.com/bloxent/news/releases/download/v1.1.1/news-1.1.1.blx",
    "id": "news",
@@ -673,7 +673,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "A small program beside Wings that searches, fetches and backs up files for other extensions.",
    "file": "https://github.com/bloxent/node/releases/download/v1.5.1/node-1.5.1.blx",
    "id": "node",
@@ -689,7 +689,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Your own pages for the panel: imprint, privacy, terms, rules and help, linked where people look, with agreement when you ask for it.",
    "file": "https://github.com/bloxent/pages/releases/download/v1.1.2/pages-1.1.2.blx",
    "id": "pages",
@@ -712,7 +712,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Everything a Palworld server needs in one place: every setting as a form, players and bans, worlds with a way back, a watch on memory, planned restarts, weekend events and updates.",
    "file": "https://github.com/bloxent/palworld/releases/download/v1.1.2/palworld-1.1.2.blx",
    "id": "palworld",
@@ -728,7 +728,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "A calendar of everything that runs by itself on your servers, schedules in plain words, and planned maintenance from the warning to the check.",
    "file": "https://github.com/bloxent/planner/releases/download/v1.0.1/planner-1.0.1.blx",
    "id": "planner",
@@ -751,7 +751,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Decide for each extension which games get it and how much of it. If you remove it, every extension works as it did before.",
    "file": "https://github.com/bloxent/plans/releases/download/v2.0.3/plans-2.0.3.blx",
    "id": "plans",
@@ -773,7 +773,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Minecraft player manager: who is on, kick, ban, teleport, inventory viewer, health and statistics. 19 more games.",
    "file": "https://github.com/bloxent/players/releases/download/v1.5.1/players-1.5.1.blx",
    "id": "players",
@@ -789,7 +789,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "A map, shop or website of a server gets its own https address. People point their domain to the node, the certificate comes by itself.",
    "file": "https://github.com/bloxent/proxy/releases/download/v1.1.0/proxy-1.1.0.blx",
    "id": "proxy",
@@ -812,7 +812,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Customers of yours sell servers to customers of their own, inside a share you give them, under a name, a logo, colours and an address of their own.",
    "file": "https://github.com/bloxent/reseller/releases/download/v1.0.0/reseller-1.0.0.blx",
    "id": "reseller",
@@ -835,23 +835,23 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Every server is a world of its own. A game look for the whole panel, with every colour in your hands.",
-   "file": "https://github.com/bloxent/roost/releases/download/v3.0.2/roost-3.0.2.blx",
+   "file": "https://github.com/bloxent/roost/releases/download/v3.0.3/roost-3.0.3.blx",
    "id": "roost",
    "name": "Roost",
-   "notes": "- The picture on top of a service in the shop stays when somebody changes between its pages\n- The box of a server keeps its full width after its page is pressed again\n- Our line at the end of a page names the address: Bloxent by zrzur.com\n- Tabs inside a box have the colour of the box in the admin area of the shop",
+   "notes": "- Several shops on one Paymenter can each wear a design of their own. Our extension Partners uses this for the shops of your partners",
    "panel": "^2.0",
-   "sha256": "02da6bd928522334c46ba6d9618bf6de5a33771ce447f1bbdc2f5faba6ecc274",
+   "sha256": "60efe253d3c95b8e532846faf7e3f4365fe855819d6c97dd2145e317a945ca9e",
    "type": "theme",
-   "version": "3.0.2",
+   "version": "3.0.3",
    "icon": "https://raw.githubusercontent.com/bloxent/roost/main/art/icon.png",
    "source": "https://github.com/bloxent/roost",
-   "time": 1798739511
+   "time": 1798766713
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "The control desk of a Rust server: wipes, updates, people, plugins, figures and settings.",
    "file": "https://github.com/bloxent/rusttools/releases/download/v1.1.2/rusttools-1.1.2.blx",
    "id": "rusttools",
@@ -867,7 +867,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Claim the server, see how it is, keep its saves safe and change its settings, through the game's own API.",
    "file": "https://github.com/bloxent/satisfactorytools/releases/download/v1.0.3/satisfactorytools-1.0.3.blx",
    "id": "satisfactorytools",
@@ -883,7 +883,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "See, copy, switch, download, upload and wipe the saves and worlds of game servers, by hand or by plan, with a way back.",
    "file": "https://github.com/bloxent/saves/releases/download/v1.0.7/saves-1.0.7.blx",
    "id": "saves",
@@ -899,7 +899,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Finds harmful files on game servers early, says how sure it is and what to do.",
    "file": "https://github.com/bloxent/scanner/releases/download/v1.0.4/scanner-1.0.4.blx",
    "id": "scanner",
@@ -915,7 +915,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Dress your panel for Ramadan, both Eids, Christmas, New Year and 25 more celebrations, or for the season. The right days come by themselves, and everybody can switch it off.",
    "file": "https://github.com/bloxent/seasons/releases/download/v1.0.2/seasons-1.0.2.blx",
    "id": "seasons",
@@ -938,7 +938,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Everything a 7 Days to Die server needs in one place: every setting as a form, players, bans and admins, saved games with a way back, new random worlds, mods, and restarts that stay clear of the blood moon.",
    "file": "https://github.com/bloxent/sevendays/releases/download/v1.0.2/sevendays-1.0.2.blx",
    "id": "sevendays",
@@ -954,7 +954,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "People sign in to the panel with an account they already have: Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam, your shop with Paymenter or your own OpenID Connect or OAuth 2 provider. Or with a passkey.",
    "file": "https://github.com/bloxent/signin/releases/download/v1.2.0/signin-1.2.0.blx",
    "id": "signin",
@@ -981,7 +981,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "People make their own account: openly, with an invite, from certain e-mail domains, or after an administrator has agreed.",
    "file": "https://github.com/bloxent/signup/releases/download/v1.1.3/signup-1.1.3.blx",
    "id": "signup",
@@ -1003,7 +1003,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "People make smaller servers out of one server and share its memory, processor and disk among them, never more than it was given.",
    "file": "https://github.com/bloxent/splitter/releases/download/v1.0.3/splitter-1.0.3.blx",
    "id": "splitter",
@@ -1025,7 +1025,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Your helpers get exactly the rights they need, and not one more. Everything they do is written down.",
    "file": "https://github.com/bloxent/staff/releases/download/v1.0.4/staff-1.0.4.blx",
    "id": "staff",
@@ -1048,7 +1048,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "The start command in blocks. Each one says what it does and what is wrong with it. Try a change, and what worked comes back by itself.",
    "file": "https://github.com/bloxent/startup/releases/download/v1.0.0/startup-1.0.0.blx",
    "id": "startup",
@@ -1071,7 +1071,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Players join at survival.example.com instead of an address with a port. People choose the name, the DNS records look after themselves.",
    "file": "https://github.com/bloxent/subdomains/releases/download/v1.0.4/subdomains-1.0.4.blx",
    "id": "subdomains",
@@ -1093,7 +1093,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "People ask for help inside the panel, and your team answers there, without a second program.",
    "file": "https://github.com/bloxent/support/releases/download/v1.1.4/support-1.1.4.blx",
    "id": "support",
@@ -1115,7 +1115,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Draw a line from a team to a group of servers, and everybody in it has the right rights. A key lets a guest in for a while, and ends by itself.",
    "file": "https://github.com/bloxent/teams/releases/download/v1.0.0/teams-1.0.0.blx",
    "id": "teams",
@@ -1138,7 +1138,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Save a finished game server as a template, with its settings, plugins and start, and make new servers from it. Passwords and keys stay out.",
    "file": "https://github.com/bloxent/templates/releases/download/v1.0.2/templates-1.0.2.blx",
    "id": "templates",
@@ -1160,7 +1160,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Everything a Terraria server needs in one place: settings as forms, players and bans, worlds with a way back, mods and plugins, versions and events. For vanilla, TShock and tModLoader.",
    "file": "https://github.com/bloxent/terraria/releases/download/v1.1.1/terraria-1.1.1.blx",
    "id": "terraria",
@@ -1176,7 +1176,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Deleted files wait in a trash and can be brought back.",
    "file": "https://github.com/bloxent/trash/releases/download/v1.1.2/trash-1.1.2.blx",
    "id": "trash",
@@ -1192,7 +1192,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Everything a Valheim server needs in one place: settings and world modifiers as a form, the join code, players and the lists of the game, worlds with a way back, mods from Thunderstore with all they need, and planned restarts.",
    "file": "https://github.com/bloxent/valheim/releases/download/v1.0.2/valheim-1.0.2.blx",
    "id": "valheim",
@@ -1208,7 +1208,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Change the software and the version of a Minecraft server in a few clicks, and go back if it goes wrong.",
    "file": "https://github.com/bloxent/versions/releases/download/v1.3.1/versions-1.3.1.blx",
    "id": "versions",
@@ -1224,7 +1224,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "See, switch, make, copy, download, upload and clean up the worlds of a Minecraft server, with a way back.",
    "file": "https://github.com/bloxent/worlds/releases/download/v1.1.3/worlds-1.1.3.blx",
    "id": "worlds",
@@ -1240,7 +1240,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Workshop mods in step, sandbox rules as a form, people, world resets with a way back and restarts for Project Zomboid servers.",
    "file": "https://github.com/bloxent/zomboidtools/releases/download/v1.0.5/zomboidtools-1.0.5.blx",
    "id": "zomboidtools",
@@ -1256,7 +1256,7 @@
   },
   {
    "author": "Zrzur",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "description": "Look after your game servers from your Zrzur chat server: commands, buttons, live cards and messages when something goes wrong.",
    "file": "https://github.com/bloxent/zrzurbot/releases/download/v2.0.1/zrzurbot-2.0.1.blx",
    "id": "zrzurbot",
