@@ -420,12 +420,12 @@
   {
    "id": "services",
    "name": "Services",
-   "description": "Pause a service, pay ahead, all bills on one day, friends in a service, and why people leave.",
+   "description": "Pause a service, pay ahead, all bills on one day, friends, another owner, a clock, and why people leave.",
    "program": "paymenter",
    "panel": "1.6",
-   "version": "1.0.1",
-   "file": "https://github.com/bloxent/paymenter-services/releases/download/v1.0.1/paymenter-services-1.0.1.zip",
-   "sha256": "22f3522dbcb1847b07b29936bd55c7c78dae88beb8f50db55b68c73b2e7353f0",
+   "version": "1.1.0",
+   "file": "https://github.com/bloxent/paymenter-services/releases/download/v1.1.0/paymenter-services-1.1.0.zip",
+   "sha256": "dda086fd8192706f90fce7d965c55e3c9e9bc5d101a8be20b31f52a87378dfc9",
    "author": "Bloxent by Zrzur",
    "source": "https://github.com/bloxent/paymenter-services",
    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxMiIgeT0iMTIiIHdpZHRoPSIxMDQiIGhlaWdodD0iMTA0IiByeD0iMjciIGZpbGw9IiM4RTg3RTAiLz48cmVjdCB4PSI0MSIgeT0iMzgiIHdpZHRoPSIxNyIgaGVpZ2h0PSI1MiIgcng9IjgiIGZpbGw9IiNGMkFCNjIiLz48cmVjdCB4PSI3MCIgeT0iMzgiIHdpZHRoPSIxNyIgaGVpZ2h0PSI1MiIgcng9IjgiIGZpbGw9IiNGMkFCNjIiLz48L3N2Zz4="
